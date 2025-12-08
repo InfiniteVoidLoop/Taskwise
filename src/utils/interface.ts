@@ -76,14 +76,6 @@ export interface UserUID{
     setUserUID: (UID: string ) => void;
 };
 
-export interface ChatBotResponse{
-    response: string;
-    isShow: boolean;
-    setResponse: (newResponse: string) => void;
-    setTrue: () => void;
-    setFalse: () => void;
-};
-
 export interface ViewNote{
     typeView: number,
     setView: (type: number) => void,

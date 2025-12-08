@@ -9,7 +9,7 @@ import Box from '@mui/material/Box';
 
 import axios from 'axios'
 
-export const onSaveForTool = async (
+export const onSave = async (
     userUID: string,
     note: Note,
     dateMonth: Dayjs,
@@ -91,7 +91,7 @@ function ModifyNote(props: ModifyNotePos) {
             return;
         }
         setLoading(true);
-        await onSaveForTool(
+        await onSave(
             userUID,
             currentNote,
             dateMonth,

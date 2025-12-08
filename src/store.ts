@@ -1,5 +1,5 @@
 import { create } from 'zustand'
-import type { ViewNote, ChatBotResponse, UserUID, ListTimestamp, Progress, ListNote, Note, VisibilityStore, CurrentNote, CacheNote, DateMonth, FinishedTask, UnfinishedTask } from './utils/interface'
+import type { ViewNote, UserUID, ListTimestamp, Progress, ListNote, Note, VisibilityStore, CurrentNote, CacheNote, DateMonth, FinishedTask, UnfinishedTask } from './utils/interface'
 import dayjs, { Dayjs } from 'dayjs'
 
 const useListNoteStore = create<ListNote>()((set) => ({
@@ -145,16 +145,8 @@ const useUserUIDStore = create<UserUID>()((set) => ({
         set(() => ({ userUID: UID }))
 }));
 
-const useChatBotResponseStore = create<ChatBotResponse>((set) => ({
-    response: '',
-    isShow: false,
-    setResponse: (newResponse: string) => set({ response: newResponse }),
-    setTrue: () => set(() => ({ isShow: true })),
-    setFalse: () => set(() => ({ isShow: false })),
-}));
-
 const useViewNoteStore = create<ViewNote>((set) => ({
     typeView: 3,
     setView: (type: number) => set(() => ({typeView: type}))
 }))
-export { useViewNoteStore, useChatBotResponseStore, useUserUIDStore, useListTimestamp, useProgressStore, useListNoteStore, useVisibilityStore, useCurrentNoteStore, useCacheNoteStore, useDateMonthStore, useRedDateStore, useGreenDateStore };
+export { useViewNoteStore,  useUserUIDStore, useListTimestamp, useProgressStore, useListNoteStore, useVisibilityStore, useCurrentNoteStore, useCacheNoteStore, useDateMonthStore, useRedDateStore, useGreenDateStore };
