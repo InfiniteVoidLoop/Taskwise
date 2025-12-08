@@ -28,7 +28,7 @@
 
   
 ##  Deployed Web URL
-[\[Link for deployed application\]]rhttps://taskwise-ai-rho.vercel.app)
+[\[Link for deployed application\]](https://taskwise-ai-rho.vercel.app)
 
 ##  Demo Video
 **Demo video link (≤ 2 minutes):**  
