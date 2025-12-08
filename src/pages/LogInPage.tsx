@@ -5,6 +5,8 @@ import CircularProgress from '@mui/material/CircularProgress';
 import Box from '@mui/material/Box';
 import Alert from '@mui/material/Alert';
 import axios from 'axios';
+import { Visibility, VisibilityOff } from '@mui/icons-material';
+import { IconButton } from '@mui/material';
 
 function LogInPage() {
     const [username, setUsername] = useState('');
@@ -88,9 +90,6 @@ function LogInPage() {
                                     onChange={handleUsernameChange}
                                     required
                                 />
-                                <div className="input-icon">
-                                    <span>👤</span>
-                                </div>
                             </div>
                         </div>
 
@@ -107,13 +106,14 @@ function LogInPage() {
                                     onChange={handlePasswordChange}
                                     required
                                 />
-                                <button
-                                    type="button"
-                                    className="password-toggle"
+                                <IconButton
+                                    aria-label="toggle password visibility"   
                                     onClick={() => setHide((prev) => !prev)}
+                                    edge="end"
+                                    className="password-toggle-icon"
                                 >
-                                    {!hide ? "👁️" : "🙈"}
-                                </button>
+                                    {hide ? <VisibilityOff /> : <Visibility />}
+                                </IconButton>
                             </div>
                         </div>
 

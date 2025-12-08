@@ -5,6 +5,8 @@ import CircularProgress from '@mui/material/CircularProgress';
 import Box from '@mui/material/Box';
 import Alert from '@mui/material/Alert';
 import axios from 'axios';
+import { Visibility, VisibilityOff } from '@mui/icons-material';
+import { IconButton } from '@mui/material'; 
 
 function SignUpPage() {
     const [username, setUsername] = useState('');
@@ -105,13 +107,14 @@ function SignUpPage() {
                                     onChange={handlePasswordChange}
                                     required
                                 />
-                                <button
-                                    type="button"
+                                <IconButton
+                                    aria-label="toggle password visibility"
+                                    onClick = {()=>setHide((prev)=> !prev)}
+                                    edge="end"
                                     className="password-toggle"
-                                    onClick={() => setHide((prev) => !prev)}
                                 >
-                                    {!hide ? "👁️" : "🙈"}
-                                </button>
+                                  {hide ? <VisibilityOff/> : <Visibility/>}
+                               </IconButton>  
                             </div>
                         </div>
                         <div className="form-group">
