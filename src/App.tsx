@@ -2,19 +2,17 @@ import LeftPanel from './components/LeftPanel.tsx'
 import StickyNote from './components/StickyNote.tsx'
 import RightPanel from './components/RightPanel.tsx'
 import ModifyNote from './components/ModifyNote.tsx'
-import {DndContext} from '@dnd-kit/core';
-import {useState} from 'react'
-import type{ DragEndEvent } from '@dnd-kit/core'
-import AddNote from './components/AddNote.tsx'
-import Response from './components/Response.tsx'
+import { DndContext } from '@dnd-kit/core';
+import { useState } from 'react'
+import type { DragEndEvent } from '@dnd-kit/core'
 
 function App() {
   const [pos, setPos] = useState({ x: 50, y: 50 });
-  const [pos1, setPos1] = useState({x: 300, y: 50}); // Different position so components don't overlap
-  
+  const [pos1, setPos1] = useState({ x: 300, y: 50 }); // Different position so components don't overlap
+
   const handleDragEnd = (event: DragEndEvent) => {
     const { delta, active } = event;
-    
+
     // Handle different draggable items
     if (active.id === 'draggable') {
       // ModifyNote component
@@ -33,13 +31,11 @@ function App() {
 
   return (
     <>
-      <AddNote/>
-      <LeftPanel/>  
-      <StickyNote/>
-      <RightPanel/>
+      <LeftPanel />
+      <StickyNote />
+      <RightPanel />
       <DndContext onDragEnd={handleDragEnd}>
-        <ModifyNote x={pos.x} y={pos.y}/>
-        <Response x={pos1.x} y={pos1.y}/>
+        <ModifyNote x={pos.x} y={pos.y} />
       </DndContext>
     </>
   )
