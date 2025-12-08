@@ -1,6 +1,6 @@
 # Taskwise
 > **A Personal Learning Journey**: This is my side project built to explore modern web development and full-stack application architecture. Through building Taskwise, I gained hands-on experience with React, TypeScript, and Firebase while creating something practical.
-## 🎯 About This Project
+##  About This Project
 **Taskwise** started as my self-learning project to understand how modern web applications are built from scratch. I wanted to challenge myself by combining multiple technologies I was curious about: React for the frontend and Firebase for backend services.
 **What I Learned:**
 - Building a full-stack application with React, TypeScript, and Node.js
@@ -151,7 +151,7 @@ Taskwise is a task management and productivity application designed to support u
 3. User adds/edits/deletes tasks → Backend updates the database.  
 
 ---
-## 🙏 Acknowledgments
+##  Acknowledgments
 This project was developed as part of my self-learning journey. Building Taskwise taught me invaluable lessons about full-stack development and what it takes to ship a complete product.
 ---
 
