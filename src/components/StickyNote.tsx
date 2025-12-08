@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import type { Note } from '../utils/interface';
 
-import { useListTimestamp, useProgressStore, useListNoteStore, useDateMonthStore, useGreenDateStore, useRedDateStore, useUserUIDStore } from '../store';
+import { useListTimestamp, useProgressStore, useListNoteStore, useDateMonthStore} from '../store';
+import { useGreenDateStore, useRedDateStore, useUserUIDStore, useViewNoteStore} from '../store';
 import NoteComponent from './NoteComponent'
 import dayjs from 'dayjs'
 import generateTimestamp from '../utils/generateTimestamp';
@@ -9,7 +10,6 @@ import { useNavigate } from 'react-router-dom';
 import CircularProgress from '@mui/material/CircularProgress';
 import Box from '@mui/material/Box';
 import axios from 'axios';
-import { useViewNoteStore } from '../store';
 
 function StickyNote() {
     const { typeView } = useViewNoteStore();

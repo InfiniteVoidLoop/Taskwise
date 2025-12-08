@@ -1,3 +1,16 @@
+# Taskwise-AI
+> **A Personal Learning Journey**: This is my side project built to explore modern web development, AI integration, and full-stack application architecture. Through building Taskwise-AI, I gained hands-on experience with React, TypeScript, Firebase, and AI APIs while creating something practical.
+## 🎯 About This Project
+**Taskwise-AI** started as my self-learning project to understand how modern web applications are built from scratch. I wanted to challenge myself by combining multiple technologies I was curious about: React for the frontend, Firebase for backend services, and AI integration through LangChain and Google's Generative AI.
+**What I Learned:**
+- Building a full-stack application with React, TypeScript, and Node.js
+- Implementing real-time data synchronization with Firebase Realtime Database
+- Integrating AI capabilities using LangChain and Google Generative AI
+- State management patterns with Zustand
+- User authentication and authorization flows
+- RESTful API design and implementation
+---
+
 ##  Project Setup & Usage
 **How to install and run your project:**  
   
@@ -26,6 +39,34 @@
 - Share the link in your README so mentors can access it.  
 
 [\[Link youtube\]](https://www.youtube.com/watch?v=wpw-pAGpQS4)
+
+## Project Architecture
+### Overall Architecture
+
+```
+┌────────────────────────────────────────────────────────────┐
+│                        Frontend (React)                    │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │
+│  │  Components  │  │    Zustand   │  │  AI Client   │      │
+│  │              │←→│    Stores    │←→│  (LangChain) │      │
+│  └──────────────┘  └──────────────┘  └──────────────┘      │
+└────────────────────────────────────────────────────────────┘
+                            ↕ (REST API)
+┌────────────────────────────────────────────────────────────┐
+│                     Backend (Express.js)                   │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │
+│  │    Routes    │→ │   Handlers   │→ │ Controllers  │      │
+│  └──────────────┘  └──────────────┘  └──────────────┘      │
+└────────────────────────────────────────────────────────────┘
+                            ↕
+┌────────────────────────────────────────────────────────────┐
+│                  Firebase Services                         │
+│  ┌──────────────┐  ┌─────────────────────────────────┐     │
+│  │ Auth Service │  │   Realtime Database (JSON)      │     │
+│  └──────────────┘  └─────────────────────────────────┘     │
+└────────────────────────────────────────────────────────────┘
+```
+
 
 ##  Project Introduction
 
@@ -119,20 +160,10 @@ Taskwise-AI is an intelligent task management and productivity application desig
 3. User adds/edits/deletes tasks → Backend updates the database.  
 4. AI ChatBot can create tasks → Calling tool → Updates tasks in the database.  
 
-##  Reflection
+---
+## 🙏 Acknowledgments
+This project was developed as part of my self-learning journey and was submitted to the NAVER AI Hackathon. Building Taskwise-AI taught me invaluable lessons about full-stack development, AI integration, and what it takes to ship a complete product.
+---
 
-### a. If you had more time, what would you expand?
-
- 
-- **Enhanced AI Features:** Improve the AI to provide smart notifications and reminders for tasks.
-- **Backend from scratch with JWT Authentication:** Improve security by implementing JWT-based authentication
-- **Collaboration Mode:** Enable team-based task management.  
-
-
-### b. If you integrate AI APIs more for your app, what would you do?
-    
- 
-- **Enhanced AI Features:** Smart notifications and reminders for tasks.
-- **Smart Modified note:** Convert user notes or ideas into detailed, plans with clear steps, deadlines, and categories.
-
-
+**Built with curiosity and lots of coffee ☕**  
+*Feel free to reach out if you have questions or want to discuss the technical decisions!*
