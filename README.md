@@ -27,8 +27,8 @@
   - `npm run dev`  
 
   
-##  Deployed Web URL or APK file
-[Link to your deployed application]
+##  Deployed Web URL
+[\[Link for deployed application\]][https://taskwise-ai-rho.vercel.app]
 
 ##  Demo Video
 **Demo video link (≤ 2 minutes):**  
@@ -111,7 +111,6 @@ Taskwise is a task management and productivity application designed to support u
 - **Node.js & Express:** Provides REST API endpoints for user accounts and task management.  
 - **Firebase:** Authentication, real-time database.    
 - **Axios:** Handles HTTP requests between frontend and backend.  
-- **CORS:** Manages cross-origin requests and environment variables securely.  
 
 
 ### e. Service Architecture & Database structure (when used)
