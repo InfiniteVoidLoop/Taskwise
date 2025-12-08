@@ -1,15 +1,9 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/YHSq4TPZ)
-# To-Do App – Preliminary Assignment Submission
-⚠️ Please complete **all sections marked with the ✍️ icon** — these are required for your submission.
-
-👀 Please Check ASSIGNMENT.md file in this repository for assignment requirements.
-
-## 🚀 Project Setup & Usage
+##  Project Setup & Usage
 **How to install and run your project:**  
-✍️  
+  
 - Clone the repository:  
-  - `git clone <your-repo-link>`  
-  - `cd hackathon-react-starter`  
+  - `git clone https://github.com/InfiniteVoidLoop/Taskwise-AI.git`  
+  - `cd Taskwise-AI`
 
 - Install dependencies:  
   - `npm install`  
@@ -21,29 +15,27 @@
   - `npm run dev`  
 
   
-## 🔗 Deployed Web URL or APK file
-✍️ [\[Paste your link here\]](https://taskwise-ai-rho.vercel.app)
+##  Deployed Web URL or APK file
+[https://taskwise-ai-rho.vercel.app]
 
-
-## 🎥 Demo Video
+##  Demo Video
 **Demo video link (≤ 2 minutes):**  
-📌 **Video Upload Guideline:** when uploading your demo video to YouTube, please set the visibility to **Unlisted**.  
+**Video Upload Guideline:** when uploading your demo video to YouTube, please set the visibility to **Unlisted**.  
 - “Unlisted” videos can only be viewed by users who have the link.  
 - The video will not appear in search results or on your channel.  
 - Share the link in your README so mentors can access it.  
 
-✍️ [Paste your video link here]
+[\[Link youtube\]](https://www.youtube.com/watch?v=wpw-pAGpQS4)
 
-
-## 💻 Project Introduction
+##  Project Introduction
 
 ### a. Overview
 
-✍️ Taskwise-AI is an intelligent task management and productivity application designed to support the users organize and track their tasks efficiently. It has a user-friendly interface with AI-powered insights which allows users to create and manage their tasks better.
+Taskwise-AI is an intelligent task management and productivity application designed to support the users organize and track their tasks efficiently. It has a user-friendly interface with AI-powered insights which allows users to create and manage their tasks better.
 
 ### b. Key Features & Function Manual
 
-✍️ 
+ 
 **Key Features:**  
 - **Task Management:** Easily add, edit, delete, and categorize.
 - **AI-Powered:** The app provides AI which can create task for user.  
@@ -61,7 +53,7 @@
 
 ### c. Unique Features (What’s special about this app?) 
 
-✍️ 
+ 
 - **Calendar Integration:** Tasks are displayed in a calendar view for clear visualization of finished and unfinished tasks.  
 - **AI Task Creation:** The app’s AI can automatically generate tasks for users based on their inputs, saving time and improving planning.  
 - **Progress Insights:** Provides visualization of task completion to help users improve efficiency.  
@@ -69,7 +61,7 @@
 
 ### d. Technology Stack and Implementation Methods
 
-✍️
+
 **Frontend:**  
 - **React:** Core framework for building front-end.  
 - **TypeScript:** Ensures type safety and better code maintainability.  
@@ -91,7 +83,7 @@
 
 ### e. Service Architecture & Database structure (when used)
 
-✍️
+
 **Service Architecture:**  
 - **Realtime Database:** Firebase Realtime Database stores all user data, tasks, categories, and progress in real-time.  
 - **Authentication:** Firebase Authentication manages secure user sign-up, login, and logout.  
@@ -127,11 +119,11 @@
 3. User adds/edits/deletes tasks → Backend updates the database.  
 4. AI ChatBot can create tasks → Calling tool → Updates tasks in the database.  
 
-## 🧠 Reflection
+##  Reflection
 
 ### a. If you had more time, what would you expand?
 
-✍️ 
+ 
 - **Enhanced AI Features:** Improve the AI to provide smart notifications and reminders for tasks.
 - **Backend from scratch with JWT Authentication:** Improve security by implementing JWT-based authentication
 - **Collaboration Mode:** Enable team-based task management.  
@@ -139,12 +131,8 @@
 
 ### b. If you integrate AI APIs more for your app, what would you do?
     
-✍️ 
+ 
 - **Enhanced AI Features:** Smart notifications and reminders for tasks.
 - **Smart Modified note:** Convert user notes or ideas into detailed, plans with clear steps, deadlines, and categories.
 
 
-## ✅ Checklist
-- [✅] Code runs without errors  
-- [✅] All required features implemented (add/edit/delete/complete tasks)  
-- [✅] All ✍️ sections are filled  
