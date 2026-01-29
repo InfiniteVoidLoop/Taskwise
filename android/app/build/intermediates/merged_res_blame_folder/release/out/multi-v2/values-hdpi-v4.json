@@ -4,7 +4,7 @@
             "outputFile": "com.taskwise.app-mergeReleaseResources-65:/values-hdpi-v4/values-hdpi-v4.xml",
             "map": [
                 {
-                    "source": "/home/bojack/.gradle/caches/transforms-3/f0397df66c0d219c6bb0e64836cf48c0/transformed/appcompat-1.6.1/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "source": "/home/bojack/.gradle/caches/transforms-3/aa8240e98b3521895f0e863fe86b1804/transformed/appcompat-1.6.1/res/values-hdpi-v4/values-hdpi-v4.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

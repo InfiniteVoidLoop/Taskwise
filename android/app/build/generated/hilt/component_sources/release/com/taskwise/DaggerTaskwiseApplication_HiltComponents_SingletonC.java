@@ -12,10 +12,13 @@ import com.taskwise.di.DatabaseModule_ProvideTaskDaoFactory;
 import com.taskwise.di.DatabaseModule_ProvideTaskDatabaseFactory;
 import com.taskwise.di.RepositoryModule_ProvideTaskRepositoryFactory;
 import com.taskwise.domain.repository.TaskRepository;
+import com.taskwise.domain.usecase.AddTaskUseCase;
 import com.taskwise.domain.usecase.DeleteTaskUseCase;
 import com.taskwise.domain.usecase.GetTasksUseCase;
 import com.taskwise.domain.usecase.ToggleTaskCompletionUseCase;
 import com.taskwise.presentation.ui.MainActivity;
+import com.taskwise.presentation.ui.screens.add.AddTaskViewModel;
+import com.taskwise.presentation.ui.screens.add.AddTaskViewModel_HiltModules_KeyModule_ProvideFactory;
 import com.taskwise.presentation.ui.screens.home.HomeViewModel;
 import com.taskwise.presentation.ui.screens.home.HomeViewModel_HiltModules_KeyModule_ProvideFactory;
 import dagger.hilt.android.ActivityRetainedLifecycle;
@@ -35,8 +38,10 @@ import dagger.hilt.android.internal.modules.ApplicationContextModule;
 import dagger.hilt.android.internal.modules.ApplicationContextModule_ProvideContextFactory;
 import dagger.internal.DaggerGenerated;
 import dagger.internal.DoubleCheck;
+import dagger.internal.MapBuilder;
 import dagger.internal.Preconditions;
 import dagger.internal.Provider;
+import dagger.internal.SetBuilder;
 import java.util.Collections;
 import java.util.Map;
 import java.util.Set;
@@ -373,7 +378,7 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
 
     @Override
     public Set<String> getViewModelKeys() {
-      return Collections.<String>singleton(HomeViewModel_HiltModules_KeyModule_ProvideFactory.provide());
+      return SetBuilder.<String>newSetBuilder(2).add(AddTaskViewModel_HiltModules_KeyModule_ProvideFactory.provide()).add(HomeViewModel_HiltModules_KeyModule_ProvideFactory.provide()).build();
     }
 
     @Override
@@ -399,6 +404,8 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
 
     private final ViewModelCImpl viewModelCImpl = this;
 
+    private Provider<AddTaskViewModel> addTaskViewModelProvider;
+
     private Provider<HomeViewModel> homeViewModelProvider;
 
     private ViewModelCImpl(SingletonCImpl singletonCImpl,
@@ -409,6 +416,10 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
 
       initialize(savedStateHandleParam, viewModelLifecycleParam);
 
+    }
+
+    private AddTaskUseCase addTaskUseCase() {
+      return new AddTaskUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
     }
 
     private GetTasksUseCase getTasksUseCase() {
@@ -426,12 +437,13 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
     @SuppressWarnings("unchecked")
     private void initialize(final SavedStateHandle savedStateHandleParam,
         final ViewModelLifecycle viewModelLifecycleParam) {
-      this.homeViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 0);
+      this.addTaskViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 0);
+      this.homeViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 1);
     }
 
     @Override
     public Map<String, javax.inject.Provider<ViewModel>> getHiltViewModelMap() {
-      return Collections.<String, javax.inject.Provider<ViewModel>>singletonMap("com.taskwise.presentation.ui.screens.home.HomeViewModel", ((Provider) homeViewModelProvider));
+      return MapBuilder.<String, javax.inject.Provider<ViewModel>>newMapBuilder(2).put("com.taskwise.presentation.ui.screens.add.AddTaskViewModel", ((Provider) addTaskViewModelProvider)).put("com.taskwise.presentation.ui.screens.home.HomeViewModel", ((Provider) homeViewModelProvider)).build();
     }
 
     @Override
@@ -460,7 +472,10 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
       @Override
       public T get() {
         switch (id) {
-          case 0: // com.taskwise.presentation.ui.screens.home.HomeViewModel 
+          case 0: // com.taskwise.presentation.ui.screens.add.AddTaskViewModel 
+          return (T) new AddTaskViewModel(viewModelCImpl.addTaskUseCase());
+
+          case 1: // com.taskwise.presentation.ui.screens.home.HomeViewModel 
           return (T) new HomeViewModel(viewModelCImpl.getTasksUseCase(), viewModelCImpl.deleteTaskUseCase(), viewModelCImpl.toggleTaskCompletionUseCase());
 
           default: throw new AssertionError(id);

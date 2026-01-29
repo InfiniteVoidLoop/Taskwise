@@ -3934,10 +3934,8 @@ int string time_picker_minute_text_field 0x7f0e0100
 int string time_picker_period_toggle_description 0x7f0e0101
 int string time_picker_pm 0x7f0e0102
 int string title 0x7f0e0103
-int string tooltip_description 0x7f0e0104
-int string tooltip_label 0x7f0e0105
-int string tooltip_long_press_label 0x7f0e0106
-int string tooltip_pane_description 0x7f0e0107
+int string tooltip_long_press_label 0x7f0e0104
+int string tooltip_pane_description 0x7f0e0105
 int style AlertDialog_AppCompat 0x7f0f0000
 int style AlertDialog_AppCompat_Light 0x7f0f0001
 int style Animation_AppCompat_Dialog 0x7f0f0002

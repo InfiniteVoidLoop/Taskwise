@@ -1,9 +1,9 @@
 <libraries>
   <library
       name="androidx.hilt:hilt-navigation-compose:1.2.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/38a161dea818fda34540c2df9c8e01b5/transformed/hilt-navigation-compose-1.2.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/9a8814abb1fd5ffae094761f62de2faa/transformed/hilt-navigation-compose-1.2.0/jars/classes.jar"
       resolved="androidx.hilt:hilt-navigation-compose:1.2.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/38a161dea818fda34540c2df9c8e01b5/transformed/hilt-navigation-compose-1.2.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/9a8814abb1fd5ffae094761f62de2faa/transformed/hilt-navigation-compose-1.2.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -14,9 +14,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.hilt:hilt-navigation:1.2.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/897a048989142e3a51e110209f838cbb/transformed/hilt-navigation-1.2.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/6a4d6232885ab9e925e9bed07659e8ba/transformed/hilt-navigation-1.2.0/jars/classes.jar"
       resolved="androidx.hilt:hilt-navigation:1.2.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/897a048989142e3a51e110209f838cbb/transformed/hilt-navigation-1.2.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/6a4d6232885ab9e925e9bed07659e8ba/transformed/hilt-navigation-1.2.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -27,9 +27,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.navigation:navigation-common:2.7.6@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/5d4c938acf17418881d1bf3985f7ff12/transformed/navigation-common-2.7.6/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/33f9a5f48bbf72403980754498a527f3/transformed/navigation-common-2.7.6/jars/classes.jar"
       resolved="androidx.navigation:navigation-common:2.7.6"
-      folder="/home/bojack/.gradle/caches/transforms-3/5d4c938acf17418881d1bf3985f7ff12/transformed/navigation-common-2.7.6"
+      folder="/home/bojack/.gradle/caches/transforms-3/33f9a5f48bbf72403980754498a527f3/transformed/navigation-common-2.7.6"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -40,9 +40,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.navigation:navigation-runtime:2.7.6@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/81419a8204415d41afa55553b94afb37/transformed/navigation-runtime-2.7.6/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/a2d37174227ddd64fc367d11d1cbfdc9/transformed/navigation-runtime-2.7.6/jars/classes.jar"
       resolved="androidx.navigation:navigation-runtime:2.7.6"
-      folder="/home/bojack/.gradle/caches/transforms-3/81419a8204415d41afa55553b94afb37/transformed/navigation-runtime-2.7.6"
+      folder="/home/bojack/.gradle/caches/transforms-3/a2d37174227ddd64fc367d11d1cbfdc9/transformed/navigation-runtime-2.7.6"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -53,9 +53,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.navigation:navigation-common-ktx:2.7.6@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/39f76d9a3d08283e830afd0c6b8f875a/transformed/navigation-common-ktx-2.7.6/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/731e82a4d872808adf32459b65100be8/transformed/navigation-common-ktx-2.7.6/jars/classes.jar"
       resolved="androidx.navigation:navigation-common-ktx:2.7.6"
-      folder="/home/bojack/.gradle/caches/transforms-3/39f76d9a3d08283e830afd0c6b8f875a/transformed/navigation-common-ktx-2.7.6"
+      folder="/home/bojack/.gradle/caches/transforms-3/731e82a4d872808adf32459b65100be8/transformed/navigation-common-ktx-2.7.6"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -66,9 +66,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.navigation:navigation-runtime-ktx:2.7.6@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/03f1ede8dcf11f07061f43ea2bf2004d/transformed/navigation-runtime-ktx-2.7.6/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/2dfc65a1df7c2b710b29c4e3352c6c21/transformed/navigation-runtime-ktx-2.7.6/jars/classes.jar"
       resolved="androidx.navigation:navigation-runtime-ktx:2.7.6"
-      folder="/home/bojack/.gradle/caches/transforms-3/03f1ede8dcf11f07061f43ea2bf2004d/transformed/navigation-runtime-ktx-2.7.6"
+      folder="/home/bojack/.gradle/caches/transforms-3/2dfc65a1df7c2b710b29c4e3352c6c21/transformed/navigation-runtime-ktx-2.7.6"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -79,9 +79,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.navigation:navigation-compose:2.7.6@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/1f1eecaff802b142d23d4dfefc197474/transformed/navigation-compose-2.7.6/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/f8841cc8bcde06d5dcb7b2d5a443ecce/transformed/navigation-compose-2.7.6/jars/classes.jar"
       resolved="androidx.navigation:navigation-compose:2.7.6"
-      folder="/home/bojack/.gradle/caches/transforms-3/1f1eecaff802b142d23d4dfefc197474/transformed/navigation-compose-2.7.6"
+      folder="/home/bojack/.gradle/caches/transforms-3/f8841cc8bcde06d5dcb7b2d5a443ecce/transformed/navigation-compose-2.7.6"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -92,9 +92,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.compose.material3:material3:1.1.2@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/10e31e2576f76b4347751a8f28c7fc4a/transformed/material3-1.1.2/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/686a69e818fec8f3103a4747d4a40678/transformed/material3-1.1.2/jars/classes.jar"
       resolved="androidx.compose.material3:material3:1.1.2"
-      folder="/home/bojack/.gradle/caches/transforms-3/10e31e2576f76b4347751a8f28c7fc4a/transformed/material3-1.1.2"
+      folder="/home/bojack/.gradle/caches/transforms-3/686a69e818fec8f3103a4747d4a40678/transformed/material3-1.1.2"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -105,9 +105,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="com.google.android.material:material:1.11.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/d7af37bea9480405c19a63f3732df5c3/transformed/material-1.11.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/97d0e6bb7fe8e08ee87ea3fe2f4c7758/transformed/material-1.11.0/jars/classes.jar"
       resolved="com.google.android.material:material:1.11.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/d7af37bea9480405c19a63f3732df5c3/transformed/material-1.11.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/97d0e6bb7fe8e08ee87ea3fe2f4c7758/transformed/material-1.11.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -118,9 +118,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.constraintlayout:constraintlayout:2.0.1@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/a16ec3d7a6882fecf294cb196df93c2d/transformed/constraintlayout-2.0.1/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/36b2127124155da3a86dc435dba2b255/transformed/constraintlayout-2.0.1/jars/classes.jar"
       resolved="androidx.constraintlayout:constraintlayout:2.0.1"
-      folder="/home/bojack/.gradle/caches/transforms-3/a16ec3d7a6882fecf294cb196df93c2d/transformed/constraintlayout-2.0.1"
+      folder="/home/bojack/.gradle/caches/transforms-3/36b2127124155da3a86dc435dba2b255/transformed/constraintlayout-2.0.1"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -131,9 +131,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.appcompat:appcompat:1.6.1@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/f0397df66c0d219c6bb0e64836cf48c0/transformed/appcompat-1.6.1/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/aa8240e98b3521895f0e863fe86b1804/transformed/appcompat-1.6.1/jars/classes.jar"
       resolved="androidx.appcompat:appcompat:1.6.1"
-      folder="/home/bojack/.gradle/caches/transforms-3/f0397df66c0d219c6bb0e64836cf48c0/transformed/appcompat-1.6.1"
+      folder="/home/bojack/.gradle/caches/transforms-3/aa8240e98b3521895f0e863fe86b1804/transformed/appcompat-1.6.1"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -144,9 +144,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.coordinatorlayout:coordinatorlayout:1.1.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/2832e3aac4a407582aedcd0de47aa4f9/transformed/coordinatorlayout-1.1.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/3f122171a6d8ea73c3986596730dec95/transformed/coordinatorlayout-1.1.0/jars/classes.jar"
       resolved="androidx.coordinatorlayout:coordinatorlayout:1.1.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/2832e3aac4a407582aedcd0de47aa4f9/transformed/coordinatorlayout-1.1.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/3f122171a6d8ea73c3986596730dec95/transformed/coordinatorlayout-1.1.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -157,9 +157,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.drawerlayout:drawerlayout:1.1.1@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/3aa1f31f1b1dd798884eed483455f8ac/transformed/drawerlayout-1.1.1/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/97f33b9d2807a6af2b3dc2b9e7c7f378/transformed/drawerlayout-1.1.1/jars/classes.jar"
       resolved="androidx.drawerlayout:drawerlayout:1.1.1"
-      folder="/home/bojack/.gradle/caches/transforms-3/3aa1f31f1b1dd798884eed483455f8ac/transformed/drawerlayout-1.1.1"
+      folder="/home/bojack/.gradle/caches/transforms-3/97f33b9d2807a6af2b3dc2b9e7c7f378/transformed/drawerlayout-1.1.1"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -170,9 +170,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.dynamicanimation:dynamicanimation:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/7fdb9be0dc59987ac17bbefeb8016c74/transformed/dynamicanimation-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/74a7c2bf0428343bed95c3608140159c/transformed/dynamicanimation-1.0.0/jars/classes.jar"
       resolved="androidx.dynamicanimation:dynamicanimation:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/7fdb9be0dc59987ac17bbefeb8016c74/transformed/dynamicanimation-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/74a7c2bf0428343bed95c3608140159c/transformed/dynamicanimation-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -183,9 +183,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.viewpager2:viewpager2:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/e8db02da0bbb25a83e75ac863e2e5273/transformed/viewpager2-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/66c9047c659b1adcb100854e62357cea/transformed/viewpager2-1.0.0/jars/classes.jar"
       resolved="androidx.viewpager2:viewpager2:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/e8db02da0bbb25a83e75ac863e2e5273/transformed/viewpager2-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/66c9047c659b1adcb100854e62357cea/transformed/viewpager2-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -196,9 +196,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.recyclerview:recyclerview:1.1.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/36ce2ae00a92aaba3ca9daef59a974fe/transformed/recyclerview-1.1.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/bb2b6c62138a2e46dc1fc874c5de7d23/transformed/recyclerview-1.1.0/jars/classes.jar"
       resolved="androidx.recyclerview:recyclerview:1.1.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/36ce2ae00a92aaba3ca9daef59a974fe/transformed/recyclerview-1.1.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/bb2b6c62138a2e46dc1fc874c5de7d23/transformed/recyclerview-1.1.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -209,9 +209,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.transition:transition:1.2.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/7df09041b16da6eb244c8eb0e9812176/transformed/transition-1.2.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/5e038a50d2c3fbf9f5342fdbddcb0df6/transformed/transition-1.2.0/jars/classes.jar"
       resolved="androidx.transition:transition:1.2.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/7df09041b16da6eb244c8eb0e9812176/transformed/transition-1.2.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/5e038a50d2c3fbf9f5342fdbddcb0df6/transformed/transition-1.2.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -222,9 +222,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.appcompat:appcompat-resources:1.6.1@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/b095764041eb8e93366a57827a2479e5/transformed/appcompat-resources-1.6.1/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/0e87c7a61b8ada55105510bde518a5ec/transformed/appcompat-resources-1.6.1/jars/classes.jar"
       resolved="androidx.appcompat:appcompat-resources:1.6.1"
-      folder="/home/bojack/.gradle/caches/transforms-3/b095764041eb8e93366a57827a2479e5/transformed/appcompat-resources-1.6.1"
+      folder="/home/bojack/.gradle/caches/transforms-3/0e87c7a61b8ada55105510bde518a5ec/transformed/appcompat-resources-1.6.1"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -235,9 +235,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.vectordrawable:vectordrawable-animated:1.1.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/1faf7e60eb6c3317e1bd618413aaf9d2/transformed/vectordrawable-animated-1.1.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/ce2a55203ad6f41eb5509d007eb6b2ce/transformed/vectordrawable-animated-1.1.0/jars/classes.jar"
       resolved="androidx.vectordrawable:vectordrawable-animated:1.1.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/1faf7e60eb6c3317e1bd618413aaf9d2/transformed/vectordrawable-animated-1.1.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/ce2a55203ad6f41eb5509d007eb6b2ce/transformed/vectordrawable-animated-1.1.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -248,9 +248,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.vectordrawable:vectordrawable:1.1.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/fc153eb492ae855e3e72fce0b55aa58a/transformed/vectordrawable-1.1.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/50098dff2fe8b1119a76fc54ff10569f/transformed/vectordrawable-1.1.0/jars/classes.jar"
       resolved="androidx.vectordrawable:vectordrawable:1.1.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/fc153eb492ae855e3e72fce0b55aa58a/transformed/vectordrawable-1.1.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/50098dff2fe8b1119a76fc54ff10569f/transformed/vectordrawable-1.1.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -261,9 +261,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="com.google.dagger:hilt-android:2.50@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/f822cc41035b5633f36bcdd7a6f513d5/transformed/hilt-android-2.50/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/e2cf0f430df9b709c65253543250dfa4/transformed/hilt-android-2.50/jars/classes.jar"
       resolved="com.google.dagger:hilt-android:2.50"
-      folder="/home/bojack/.gradle/caches/transforms-3/f822cc41035b5633f36bcdd7a6f513d5/transformed/hilt-android-2.50"
+      folder="/home/bojack/.gradle/caches/transforms-3/e2cf0f430df9b709c65253543250dfa4/transformed/hilt-android-2.50"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -274,9 +274,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.fragment:fragment:1.5.1@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/8602e312fcf7337b4bbd2993cdd3acd7/transformed/fragment-1.5.1/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/1101bb3a12028ee738590654b748b681/transformed/fragment-1.5.1/jars/classes.jar"
       resolved="androidx.fragment:fragment:1.5.1"
-      folder="/home/bojack/.gradle/caches/transforms-3/8602e312fcf7337b4bbd2993cdd3acd7/transformed/fragment-1.5.1"
+      folder="/home/bojack/.gradle/caches/transforms-3/1101bb3a12028ee738590654b748b681/transformed/fragment-1.5.1"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -287,9 +287,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.viewpager:viewpager:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/a7c4a7233962657c4a83592711f0a811/transformed/viewpager-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/878f3a131c9cb491708294299b80cbe5/transformed/viewpager-1.0.0/jars/classes.jar"
       resolved="androidx.viewpager:viewpager:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/a7c4a7233962657c4a83592711f0a811/transformed/viewpager-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/878f3a131c9cb491708294299b80cbe5/transformed/viewpager-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -300,9 +300,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.customview:customview:1.1.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/4c124edfe52b4aa3d197876999dee6bb/transformed/customview-1.1.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/2e02c3f905109fd7725a0ca55393b5dc/transformed/customview-1.1.0/jars/classes.jar"
       resolved="androidx.customview:customview:1.1.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/4c124edfe52b4aa3d197876999dee6bb/transformed/customview-1.1.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/2e02c3f905109fd7725a0ca55393b5dc/transformed/customview-1.1.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -313,9 +313,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.legacy:legacy-support-core-utils:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/3f062bc277418c0ec590e282d6c627c6/transformed/legacy-support-core-utils-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/2740e537cd4ed24453f2c2620c8e8f5c/transformed/legacy-support-core-utils-1.0.0/jars/classes.jar"
       resolved="androidx.legacy:legacy-support-core-utils:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/3f062bc277418c0ec590e282d6c627c6/transformed/legacy-support-core-utils-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/2740e537cd4ed24453f2c2620c8e8f5c/transformed/legacy-support-core-utils-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -326,9 +326,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.loader:loader:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/dd647a7554e3b2919387dccdf32c8b76/transformed/loader-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/396f518c954b57ea9e4ad3141d380ad6/transformed/loader-1.0.0/jars/classes.jar"
       resolved="androidx.loader:loader:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/dd647a7554e3b2919387dccdf32c8b76/transformed/loader-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/396f518c954b57ea9e4ad3141d380ad6/transformed/loader-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -339,9 +339,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.core:core:1.12.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/2565a6518ac0868e9d9edc1db5dd9ab3/transformed/core-1.12.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/7d8dad92638504a3b985a57bb2b553f8/transformed/core-1.12.0/jars/classes.jar"
       resolved="androidx.core:core:1.12.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/2565a6518ac0868e9d9edc1db5dd9ab3/transformed/core-1.12.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/7d8dad92638504a3b985a57bb2b553f8/transformed/core-1.12.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -352,9 +352,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/8e39fcb9f040673d70277457706af563/transformed/lifecycle-livedata-core-ktx-2.7.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/d8cdf1e7e1f1d8bb494903aa1f3a3fd9/transformed/lifecycle-livedata-core-ktx-2.7.0/jars/classes.jar"
       resolved="androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/8e39fcb9f040673d70277457706af563/transformed/lifecycle-livedata-core-ktx-2.7.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/d8cdf1e7e1f1d8bb494903aa1f3a3fd9/transformed/lifecycle-livedata-core-ktx-2.7.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -365,9 +365,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.lifecycle:lifecycle-livedata:2.7.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/1b78254f5298ab37095692787d85107d/transformed/lifecycle-livedata-2.7.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/a435a9b49c78aa24f3df6ba30b58f30a/transformed/lifecycle-livedata-2.7.0/jars/classes.jar"
       resolved="androidx.lifecycle:lifecycle-livedata:2.7.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/1b78254f5298ab37095692787d85107d/transformed/lifecycle-livedata-2.7.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/a435a9b49c78aa24f3df6ba30b58f30a/transformed/lifecycle-livedata-2.7.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -378,9 +378,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.lifecycle:lifecycle-livedata-core:2.7.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/9f1fec2385633ca1199b942621badbf0/transformed/lifecycle-livedata-core-2.7.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/73eee3b178062ad66fb8044512c87e65/transformed/lifecycle-livedata-core-2.7.0/jars/classes.jar"
       resolved="androidx.lifecycle:lifecycle-livedata-core:2.7.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/9f1fec2385633ca1199b942621badbf0/transformed/lifecycle-livedata-core-2.7.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/73eee3b178062ad66fb8044512c87e65/transformed/lifecycle-livedata-core-2.7.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -391,9 +391,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/949e1e8cc08534e32a9c96479ff0431f/transformed/lifecycle-viewmodel-ktx-2.7.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/3b13e12001ffde0022202087740ea19d/transformed/lifecycle-viewmodel-ktx-2.7.0/jars/classes.jar"
       resolved="androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/949e1e8cc08534e32a9c96479ff0431f/transformed/lifecycle-viewmodel-ktx-2.7.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/3b13e12001ffde0022202087740ea19d/transformed/lifecycle-viewmodel-ktx-2.7.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -408,9 +408,9 @@
       resolved="androidx.lifecycle:lifecycle-common-java8:2.7.0"/>
   <library
       name="androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/6d06a2bce554ea124d391c1a3438a8ba/transformed/lifecycle-viewmodel-savedstate-2.7.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/a334ffcdb776db3cec15253918110f3c/transformed/lifecycle-viewmodel-savedstate-2.7.0/jars/classes.jar"
       resolved="androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/6d06a2bce554ea124d391c1a3438a8ba/transformed/lifecycle-viewmodel-savedstate-2.7.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/a334ffcdb776db3cec15253918110f3c/transformed/lifecycle-viewmodel-savedstate-2.7.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -425,9 +425,9 @@
       resolved="androidx.lifecycle:lifecycle-common:2.7.0"/>
   <library
       name="androidx.lifecycle:lifecycle-viewmodel:2.7.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/439997f4f132cd684e338850e949c52f/transformed/lifecycle-viewmodel-2.7.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/793d033b412e49ce926fca04eb29d578/transformed/lifecycle-viewmodel-2.7.0/jars/classes.jar"
       resolved="androidx.lifecycle:lifecycle-viewmodel:2.7.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/439997f4f132cd684e338850e949c52f/transformed/lifecycle-viewmodel-2.7.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/793d033b412e49ce926fca04eb29d578/transformed/lifecycle-viewmodel-2.7.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -438,9 +438,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.lifecycle:lifecycle-runtime:2.7.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/a14004e577d2394f9a20d37d5da88a33/transformed/lifecycle-runtime-2.7.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/4070f19b96df95085d765052eb4c8cfe/transformed/lifecycle-runtime-2.7.0/jars/classes.jar"
       resolved="androidx.lifecycle:lifecycle-runtime:2.7.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/a14004e577d2394f9a20d37d5da88a33/transformed/lifecycle-runtime-2.7.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/4070f19b96df95085d765052eb4c8cfe/transformed/lifecycle-runtime-2.7.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -451,9 +451,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.lifecycle:lifecycle-runtime-compose:2.7.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/5c80133c6fb8111e1f270f912a6381a2/transformed/lifecycle-runtime-compose-2.7.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/030987a5e062269c507408e7fb1191f8/transformed/lifecycle-runtime-compose-2.7.0/jars/classes.jar"
       resolved="androidx.lifecycle:lifecycle-runtime-compose:2.7.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/5c80133c6fb8111e1f270f912a6381a2/transformed/lifecycle-runtime-compose-2.7.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/030987a5e062269c507408e7fb1191f8/transformed/lifecycle-runtime-compose-2.7.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -464,9 +464,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.lifecycle:lifecycle-runtime-ktx:2.7.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/5738100c903aa113296abb32b11ef086/transformed/lifecycle-runtime-ktx-2.7.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/068bad659c3b5a0f754a2c7931524f10/transformed/lifecycle-runtime-ktx-2.7.0/jars/classes.jar"
       resolved="androidx.lifecycle:lifecycle-runtime-ktx:2.7.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/5738100c903aa113296abb32b11ef086/transformed/lifecycle-runtime-ktx-2.7.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/068bad659c3b5a0f754a2c7931524f10/transformed/lifecycle-runtime-ktx-2.7.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -477,9 +477,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/0cd7837c759dc074ad8a54e99f0bc225/transformed/lifecycle-viewmodel-compose-2.7.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/c324b96770cabc8b19be85eed77fa789/transformed/lifecycle-viewmodel-compose-2.7.0/jars/classes.jar"
       resolved="androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/0cd7837c759dc074ad8a54e99f0bc225/transformed/lifecycle-viewmodel-compose-2.7.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/c324b96770cabc8b19be85eed77fa789/transformed/lifecycle-viewmodel-compose-2.7.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -489,10 +489,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.material:material-icons-core-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/c0b06e44de7f540af1682f0cbe2a2ef7/transformed/material-icons-core-release/jars/classes.jar"
-      resolved="androidx.compose.material:material-icons-core-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/c0b06e44de7f540af1682f0cbe2a2ef7/transformed/material-icons-core-release"
+      name="androidx.compose.material:material-icons-core-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/1a0c4a1d9361a069f82d41f636509842/transformed/material-icons-core-release/jars/classes.jar"
+      resolved="androidx.compose.material:material-icons-core-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/1a0c4a1d9361a069f82d41f636509842/transformed/material-icons-core-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -502,10 +502,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.material:material-ripple-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/004406ca23c62cf12644eefc4afff097/transformed/material-ripple-release/jars/classes.jar"
-      resolved="androidx.compose.material:material-ripple-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/004406ca23c62cf12644eefc4afff097/transformed/material-ripple-release"
+      name="androidx.compose.material:material-ripple-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/311fd8f70074c708be9c168f272ec4a2/transformed/material-ripple-release/jars/classes.jar"
+      resolved="androidx.compose.material:material-ripple-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/311fd8f70074c708be9c168f272ec4a2/transformed/material-ripple-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -515,10 +515,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.foundation:foundation-layout-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/6df98147249a7c3decc59761d4332b49/transformed/foundation-layout-release/jars/classes.jar"
-      resolved="androidx.compose.foundation:foundation-layout-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/6df98147249a7c3decc59761d4332b49/transformed/foundation-layout-release"
+      name="androidx.compose.foundation:foundation-layout-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/82f0d59d42f383f014ce940f0413f98f/transformed/foundation-layout-release/jars/classes.jar"
+      resolved="androidx.compose.foundation:foundation-layout-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/82f0d59d42f383f014ce940f0413f98f/transformed/foundation-layout-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -528,10 +528,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.foundation:foundation-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/02f9588b0df859e02233aa4cd8acd3fc/transformed/foundation-release/jars/classes.jar"
-      resolved="androidx.compose.foundation:foundation-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/02f9588b0df859e02233aa4cd8acd3fc/transformed/foundation-release"
+      name="androidx.compose.foundation:foundation-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/e88b17a32d9bb885207a22bd341b69e1/transformed/foundation-release/jars/classes.jar"
+      resolved="androidx.compose.foundation:foundation-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/e88b17a32d9bb885207a22bd341b69e1/transformed/foundation-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -541,10 +541,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.animation:animation-core-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/8fa8d9c43138c99f122a2cd65304f5e0/transformed/animation-core-release/jars/classes.jar"
-      resolved="androidx.compose.animation:animation-core-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/8fa8d9c43138c99f122a2cd65304f5e0/transformed/animation-core-release"
+      name="androidx.compose.animation:animation-core-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/fe8338717723bb39b7a1c3bf67d1b14f/transformed/animation-core-release/jars/classes.jar"
+      resolved="androidx.compose.animation:animation-core-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/fe8338717723bb39b7a1c3bf67d1b14f/transformed/animation-core-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -554,10 +554,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.animation:animation-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/20fc5cb4d82093fb292bee3e91f093ef/transformed/animation-release/jars/classes.jar"
-      resolved="androidx.compose.animation:animation-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/20fc5cb4d82093fb292bee3e91f093ef/transformed/animation-release"
+      name="androidx.compose.animation:animation-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/0d233cd37ae7ac5f8d3b5b41c3fae480/transformed/animation-release/jars/classes.jar"
+      resolved="androidx.compose.animation:animation-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/0d233cd37ae7ac5f8d3b5b41c3fae480/transformed/animation-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -567,10 +567,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.ui:ui-util-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/265845fe880380e190d89f5ccc671a58/transformed/ui-util-release/jars/classes.jar"
-      resolved="androidx.compose.ui:ui-util-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/265845fe880380e190d89f5ccc671a58/transformed/ui-util-release"
+      name="androidx.compose.ui:ui-unit-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/ed2a376f0577cdce52724f47c459f3b3/transformed/ui-unit-release/jars/classes.jar"
+      resolved="androidx.compose.ui:ui-unit-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/ed2a376f0577cdce52724f47c459f3b3/transformed/ui-unit-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -580,10 +580,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.ui:ui-unit-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/bf2cf80d968e01c23075321ec4d049cf/transformed/ui-unit-release/jars/classes.jar"
-      resolved="androidx.compose.ui:ui-unit-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/bf2cf80d968e01c23075321ec4d049cf/transformed/ui-unit-release"
+      name="androidx.compose.ui:ui-geometry-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/61d93f21cba7f7534d859246b7b79664/transformed/ui-geometry-release/jars/classes.jar"
+      resolved="androidx.compose.ui:ui-geometry-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/61d93f21cba7f7534d859246b7b79664/transformed/ui-geometry-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -593,10 +593,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.ui:ui-geometry-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/289cd0f6fb6c8efacfa3309762831b59/transformed/ui-geometry-release/jars/classes.jar"
-      resolved="androidx.compose.ui:ui-geometry-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/289cd0f6fb6c8efacfa3309762831b59/transformed/ui-geometry-release"
+      name="androidx.compose.ui:ui-tooling-data-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/fd07eebee9f4da8e8b83f3eee3380f29/transformed/ui-tooling-data-release/jars/classes.jar"
+      resolved="androidx.compose.ui:ui-tooling-data-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/fd07eebee9f4da8e8b83f3eee3380f29/transformed/ui-tooling-data-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -606,10 +606,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.ui:ui-tooling-data-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/8d8732ba0614b201919953eb91861138/transformed/ui-tooling-data-release/jars/classes.jar"
-      resolved="androidx.compose.ui:ui-tooling-data-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/8d8732ba0614b201919953eb91861138/transformed/ui-tooling-data-release"
+      name="androidx.compose.ui:ui-text-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/e580302059636df9f25e3fd3030bb691/transformed/ui-text-release/jars/classes.jar"
+      resolved="androidx.compose.ui:ui-text-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/e580302059636df9f25e3fd3030bb691/transformed/ui-text-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -619,10 +619,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.ui:ui-text-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/945bc72b9c3320f88536b9d8f42d92a6/transformed/ui-text-release/jars/classes.jar"
-      resolved="androidx.compose.ui:ui-text-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/945bc72b9c3320f88536b9d8f42d92a6/transformed/ui-text-release"
+      name="androidx.compose.ui:ui-tooling-preview-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/2bbf3fc1bae8fa4c364428ccf2eeba98/transformed/ui-tooling-preview-release/jars/classes.jar"
+      resolved="androidx.compose.ui:ui-tooling-preview-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/2bbf3fc1bae8fa4c364428ccf2eeba98/transformed/ui-tooling-preview-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -632,10 +632,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.ui:ui-tooling-preview-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/b4fba286c53b0b8c01c2de4cba9fd3ed/transformed/ui-tooling-preview-release/jars/classes.jar"
-      resolved="androidx.compose.ui:ui-tooling-preview-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/b4fba286c53b0b8c01c2de4cba9fd3ed/transformed/ui-tooling-preview-release"
+      name="androidx.compose.ui:ui-graphics-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/205187da2570c503c7a63f8f81bdd66e/transformed/ui-graphics-release/jars/classes.jar"
+      resolved="androidx.compose.ui:ui-graphics-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/205187da2570c503c7a63f8f81bdd66e/transformed/ui-graphics-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -645,10 +645,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.ui:ui-graphics-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/812139665565c86caa696be5ce67003b/transformed/ui-graphics-release/jars/classes.jar"
-      resolved="androidx.compose.ui:ui-graphics-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/812139665565c86caa696be5ce67003b/transformed/ui-graphics-release"
+      name="androidx.compose.ui:ui-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/5a79d469584da590480361058038679a/transformed/ui-release/jars/classes.jar"
+      resolved="androidx.compose.ui:ui-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/5a79d469584da590480361058038679a/transformed/ui-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -658,10 +658,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.ui:ui-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/7a8c1158dc1e72790ab704a44191a903/transformed/ui-release/jars/classes.jar"
-      resolved="androidx.compose.ui:ui-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/7a8c1158dc1e72790ab704a44191a903/transformed/ui-release"
+      name="androidx.compose.ui:ui-tooling-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/a4ca8565bdd47bd8e90aa871f1d4d6a2/transformed/ui-tooling-release/jars/classes.jar"
+      resolved="androidx.compose.ui:ui-tooling-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/a4ca8565bdd47bd8e90aa871f1d4d6a2/transformed/ui-tooling-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -671,23 +671,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.ui:ui-tooling-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/87842719b151aacc7b3215e60dc767fb/transformed/ui-tooling-release/jars/classes.jar"
-      resolved="androidx.compose.ui:ui-tooling-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/87842719b151aacc7b3215e60dc767fb/transformed/ui-tooling-release"
-      manifest="AndroidManifest.xml"
-      resFolder="res"
-      assetsFolder="assets"
-      lintJar="lint.jar"
-      publicResources="public.txt"
-      symbolFile="R.txt"
-      externalAnnotations="annotations.zip"
-      proguardRules="proguard.txt"/>
-  <library
-      name="androidx.compose.ui:ui-test-manifest:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/efd6f0526435d6eee570eec0939b3614/transformed/ui-test-manifest-1.6.0/jars/classes.jar"
-      resolved="androidx.compose.ui:ui-test-manifest:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/efd6f0526435d6eee570eec0939b3614/transformed/ui-test-manifest-1.6.0"
+      name="androidx.compose.ui:ui-test-manifest:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/b1c06b1070f7040d8d69fdf9ba61e1c3/transformed/ui-test-manifest-1.5.4/jars/classes.jar"
+      resolved="androidx.compose.ui:ui-test-manifest:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/b1c06b1070f7040d8d69fdf9ba61e1c3/transformed/ui-test-manifest-1.5.4"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -698,9 +685,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.activity:activity:1.8.2@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/6f490fb17c97db0da904d9eb0ee1aaab/transformed/activity-1.8.2/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/9d1162df6601bc7366120c9a542301ee/transformed/activity-1.8.2/jars/classes.jar"
       resolved="androidx.activity:activity:1.8.2"
-      folder="/home/bojack/.gradle/caches/transforms-3/6f490fb17c97db0da904d9eb0ee1aaab/transformed/activity-1.8.2"
+      folder="/home/bojack/.gradle/caches/transforms-3/9d1162df6601bc7366120c9a542301ee/transformed/activity-1.8.2"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -711,9 +698,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.activity:activity-compose:1.8.2@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/a5152121c4f3d9900f2a95a69e7c10fe/transformed/activity-compose-1.8.2/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/fea5c095d73b18aa66780cb556b73430/transformed/activity-compose-1.8.2/jars/classes.jar"
       resolved="androidx.activity:activity-compose:1.8.2"
-      folder="/home/bojack/.gradle/caches/transforms-3/a5152121c4f3d9900f2a95a69e7c10fe/transformed/activity-compose-1.8.2"
+      folder="/home/bojack/.gradle/caches/transforms-3/fea5c095d73b18aa66780cb556b73430/transformed/activity-compose-1.8.2"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -724,9 +711,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.activity:activity-ktx:1.8.2@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/bd0a76ca672e71fb5b8d95828faff288/transformed/activity-ktx-1.8.2/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/c50c1976a8bd60199a228689001a6dee/transformed/activity-ktx-1.8.2/jars/classes.jar"
       resolved="androidx.activity:activity-ktx:1.8.2"
-      folder="/home/bojack/.gradle/caches/transforms-3/bd0a76ca672e71fb5b8d95828faff288/transformed/activity-ktx-1.8.2"
+      folder="/home/bojack/.gradle/caches/transforms-3/c50c1976a8bd60199a228689001a6dee/transformed/activity-ktx-1.8.2"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -737,9 +724,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.core:core-ktx:1.12.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/e020d573e04b3cefb74ff8bf34fdd245/transformed/core-ktx-1.12.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/06de6b0a26c7a1409db1840807d18662/transformed/core-ktx-1.12.0/jars/classes.jar"
       resolved="androidx.core:core-ktx:1.12.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/e020d573e04b3cefb74ff8bf34fdd245/transformed/core-ktx-1.12.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/06de6b0a26c7a1409db1840807d18662/transformed/core-ktx-1.12.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -754,9 +741,9 @@
       resolved="androidx.room:room-common:2.6.1"/>
   <library
       name="androidx.room:room-runtime:2.6.1@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/79e6e8a3c6fdba3c0889525dc8dcd874/transformed/room-runtime-2.6.1/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/011a30f8fa8d6679dfec5a75fa292633/transformed/room-runtime-2.6.1/jars/classes.jar"
       resolved="androidx.room:room-runtime:2.6.1"
-      folder="/home/bojack/.gradle/caches/transforms-3/79e6e8a3c6fdba3c0889525dc8dcd874/transformed/room-runtime-2.6.1"
+      folder="/home/bojack/.gradle/caches/transforms-3/011a30f8fa8d6679dfec5a75fa292633/transformed/room-runtime-2.6.1"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -767,9 +754,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.room:room-ktx:2.6.1@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/c0ac4339b8268478deca17d8459fc6af/transformed/room-ktx-2.6.1/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/3c0d52d477640e5947c134d9070faa1f/transformed/room-ktx-2.6.1/jars/classes.jar"
       resolved="androidx.room:room-ktx:2.6.1"
-      folder="/home/bojack/.gradle/caches/transforms-3/c0ac4339b8268478deca17d8459fc6af/transformed/room-ktx-2.6.1"
+      folder="/home/bojack/.gradle/caches/transforms-3/3c0d52d477640e5947c134d9070faa1f/transformed/room-ktx-2.6.1"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -779,10 +766,14 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
+      name="org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10@jar"
+      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk7/1.9.10/bc5bfc2690338defd5195b05c57562f2194eeb10/kotlin-stdlib-jdk7-1.9.10.jar"
+      resolved="org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10"/>
+  <library
       name="androidx.annotation:annotation-experimental:1.3.1@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/bfd63eb3c2dfe5e354aa0f531af8bfb3/transformed/annotation-experimental-1.3.1/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/e13934ec64abcc987edd5157bc19d36b/transformed/annotation-experimental-1.3.1/jars/classes.jar"
       resolved="androidx.annotation:annotation-experimental:1.3.1"
-      folder="/home/bojack/.gradle/caches/transforms-3/bfd63eb3c2dfe5e354aa0f531af8bfb3/transformed/annotation-experimental-1.3.1"
+      folder="/home/bojack/.gradle/caches/transforms-3/e13934ec64abcc987edd5157bc19d36b/transformed/annotation-experimental-1.3.1"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -793,9 +784,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.savedstate:savedstate-ktx:1.2.1@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/a1939b35f89be047e7acc59f74cce3bb/transformed/savedstate-ktx-1.2.1/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/49600883b9458cd6f9da2409cf141c6d/transformed/savedstate-ktx-1.2.1/jars/classes.jar"
       resolved="androidx.savedstate:savedstate-ktx:1.2.1"
-      folder="/home/bojack/.gradle/caches/transforms-3/a1939b35f89be047e7acc59f74cce3bb/transformed/savedstate-ktx-1.2.1"
+      folder="/home/bojack/.gradle/caches/transforms-3/49600883b9458cd6f9da2409cf141c6d/transformed/savedstate-ktx-1.2.1"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -806,9 +797,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.savedstate:savedstate:1.2.1@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/978d7bcc2ffc11e683c6cf14227e69b7/transformed/savedstate-1.2.1/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/9df048d3ee43b2a1626adccf1def3361/transformed/savedstate-1.2.1/jars/classes.jar"
       resolved="androidx.savedstate:savedstate:1.2.1"
-      folder="/home/bojack/.gradle/caches/transforms-3/978d7bcc2ffc11e683c6cf14227e69b7/transformed/savedstate-1.2.1"
+      folder="/home/bojack/.gradle/caches/transforms-3/9df048d3ee43b2a1626adccf1def3361/transformed/savedstate-1.2.1"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -819,9 +810,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.cardview:cardview:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/80fc708cdeab0a0857d0604aa831d50b/transformed/cardview-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/723a32591ddc82f0a9fd2d9ec5e73388/transformed/cardview-1.0.0/jars/classes.jar"
       resolved="androidx.cardview:cardview:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/80fc708cdeab0a0857d0604aa831d50b/transformed/cardview-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/723a32591ddc82f0a9fd2d9ec5e73388/transformed/cardview-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -832,9 +823,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.sqlite:sqlite-framework:2.4.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/fbbe4ab0f8b02a9315d55e6996509a32/transformed/sqlite-framework-2.4.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/8444956f70eeb98428ed571f58774272/transformed/sqlite-framework-2.4.0/jars/classes.jar"
       resolved="androidx.sqlite:sqlite-framework:2.4.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/fbbe4ab0f8b02a9315d55e6996509a32/transformed/sqlite-framework-2.4.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/8444956f70eeb98428ed571f58774272/transformed/sqlite-framework-2.4.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -845,9 +836,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.sqlite:sqlite:2.4.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/0053d9ac45165db27784c6e76e63bf39/transformed/sqlite-2.4.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/49343c6fa64b4cabe1a7766d14f8b152/transformed/sqlite-2.4.0/jars/classes.jar"
       resolved="androidx.sqlite:sqlite:2.4.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/0053d9ac45165db27784c6e76e63bf39/transformed/sqlite-2.4.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/49343c6fa64b4cabe1a7766d14f8b152/transformed/sqlite-2.4.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -858,9 +849,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.versionedparcelable:versionedparcelable:1.1.1@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/adececa8ebe53d6895cadcf8114f35b5/transformed/versionedparcelable-1.1.1/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/6c4d492677c645adcfcd9edd72e1b547/transformed/versionedparcelable-1.1.1/jars/classes.jar"
       resolved="androidx.versionedparcelable:versionedparcelable:1.1.1"
-      folder="/home/bojack/.gradle/caches/transforms-3/adececa8ebe53d6895cadcf8114f35b5/transformed/versionedparcelable-1.1.1"
+      folder="/home/bojack/.gradle/caches/transforms-3/6c4d492677c645adcfcd9edd72e1b547/transformed/versionedparcelable-1.1.1"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -871,9 +862,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.arch.core:core-runtime:2.2.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/f7badc4439918784509368f20623272d/transformed/core-runtime-2.2.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/5c7e0fe3ca2c649a48839c3d4ada26a1/transformed/core-runtime-2.2.0/jars/classes.jar"
       resolved="androidx.arch.core:core-runtime:2.2.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/f7badc4439918784509368f20623272d/transformed/core-runtime-2.2.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/5c7e0fe3ca2c649a48839c3d4ada26a1/transformed/core-runtime-2.2.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -887,10 +878,10 @@
       jars="/home/bojack/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.2.0/5e1b8b81dfd5f52c56a8d53b18ca759c19a301f3/core-common-2.2.0.jar"
       resolved="androidx.arch.core:core-common:2.2.0"/>
   <library
-      name="androidx.compose.runtime:runtime-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/1a010df1ce764fa2cdd9f6dde28bfe05/transformed/runtime-release/jars/classes.jar"
-      resolved="androidx.compose.runtime:runtime-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/1a010df1ce764fa2cdd9f6dde28bfe05/transformed/runtime-release"
+      name="androidx.compose.runtime:runtime-saveable-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/c0bfa256b2b87d21574248d36240bc19/transformed/runtime-saveable-release/jars/classes.jar"
+      resolved="androidx.compose.runtime:runtime-saveable-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/c0bfa256b2b87d21574248d36240bc19/transformed/runtime-saveable-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -900,10 +891,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.compose.runtime:runtime-saveable-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/efc1d85f9ddacab1b9de60a7a655caaa/transformed/runtime-saveable-release/jars/classes.jar"
-      resolved="androidx.compose.runtime:runtime-saveable-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/efc1d85f9ddacab1b9de60a7a655caaa/transformed/runtime-saveable-release"
+      name="androidx.compose.runtime:runtime-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/3ce5a384ede8d6cfa4e29e8547756665/transformed/runtime-release/jars/classes.jar"
+      resolved="androidx.compose.runtime:runtime-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/3ce5a384ede8d6cfa4e29e8547756665/transformed/runtime-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -914,9 +905,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.cursoradapter:cursoradapter:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/f2b2474f43421ac93006e927df5203d8/transformed/cursoradapter-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/8bb62d71afe33e851544da8b28b0c77c/transformed/cursoradapter-1.0.0/jars/classes.jar"
       resolved="androidx.cursoradapter:cursoradapter:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/f2b2474f43421ac93006e927df5203d8/transformed/cursoradapter-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/8bb62d71afe33e851544da8b28b0c77c/transformed/cursoradapter-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -926,14 +917,14 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.collection:collection-jvm:1.4.0@jar"
-      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-jvm/1.4.0/e209fb7bd1183032f55a0408121c6251a81acb49/collection-jvm-1.4.0.jar"
-      resolved="androidx.collection:collection-jvm:1.4.0"/>
+      name="androidx.collection:collection:1.1.0@jar"
+      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/androidx.collection/collection/1.1.0/1f27220b47669781457de0d600849a5de0e89909/collection-1.1.0.jar"
+      resolved="androidx.collection:collection:1.1.0"/>
   <library
       name="androidx.documentfile:documentfile:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/a63d707f7ce68e2b05f17054c02de613/transformed/documentfile-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/1b4df1a0f52b618289dc9b97032baa0b/transformed/documentfile-1.0.0/jars/classes.jar"
       resolved="androidx.documentfile:documentfile:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/a63d707f7ce68e2b05f17054c02de613/transformed/documentfile-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/1b4df1a0f52b618289dc9b97032baa0b/transformed/documentfile-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -944,9 +935,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.localbroadcastmanager:localbroadcastmanager:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/adab1b420323bbf31aafad666924b1c2/transformed/localbroadcastmanager-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/97b88f7ec8e01d6004e8c9f379e79d96/transformed/localbroadcastmanager-1.0.0/jars/classes.jar"
       resolved="androidx.localbroadcastmanager:localbroadcastmanager:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/adab1b420323bbf31aafad666924b1c2/transformed/localbroadcastmanager-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/97b88f7ec8e01d6004e8c9f379e79d96/transformed/localbroadcastmanager-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -957,9 +948,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.print:print:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/58aee6630e5247a1066c544e72d7ae3c/transformed/print-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/51128345d74da2bdbe8003f4b255ad66/transformed/print-1.0.0/jars/classes.jar"
       resolved="androidx.print:print:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/58aee6630e5247a1066c544e72d7ae3c/transformed/print-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/51128345d74da2bdbe8003f4b255ad66/transformed/print-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -970,9 +961,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.interpolator:interpolator:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/102a64aa0240655830ddc4f88e959487/transformed/interpolator-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/14a434ea829f24dc4dc036abffa399cf/transformed/interpolator-1.0.0/jars/classes.jar"
       resolved="androidx.interpolator:interpolator:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/102a64aa0240655830ddc4f88e959487/transformed/interpolator-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/14a434ea829f24dc4dc036abffa399cf/transformed/interpolator-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -982,13 +973,17 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.annotation:annotation-jvm:1.7.0@jar"
-      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-jvm/1.7.0/920472d40adcdef5e18708976b3e314f9a636fcd/annotation-jvm-1.7.0.jar"
-      resolved="androidx.annotation:annotation-jvm:1.7.0"/>
+      name="androidx.annotation:annotation-jvm:1.6.0@jar"
+      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-jvm/1.6.0/a7257339a052df0f91433cf9651231bbb802b502/annotation-jvm-1.6.0.jar"
+      resolved="androidx.annotation:annotation-jvm:1.6.0"/>
   <library
-      name="org.jetbrains.kotlin:kotlin-stdlib:1.9.22@jar"
-      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.9.22/d6c44cd08d8f3f9bece8101216dbe6553365c6e3/kotlin-stdlib-1.9.22.jar"
-      resolved="org.jetbrains.kotlin:kotlin-stdlib:1.9.22"/>
+      name="org.jetbrains.kotlin:kotlin-stdlib:1.9.20@jar"
+      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.9.20/e58b4816ac517e9cc5df1db051120c63d4cde669/kotlin-stdlib-1.9.20.jar"
+      resolved="org.jetbrains.kotlin:kotlin-stdlib:1.9.20"/>
+  <library
+      name="org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10@jar"
+      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk8/1.9.10/c7510d64a83411a649c76f2778304ddf71d7437b/kotlin-stdlib-jdk8-1.9.10.jar"
+      resolved="org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10"/>
   <library
       name="org.jetbrains:annotations:23.0.0@jar"
       jars="/home/bojack/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/23.0.0/8cc20c07506ec18e0834947b84a864bfc094484e/annotations-23.0.0.jar"
@@ -1007,9 +1002,9 @@
       resolved="javax.inject:javax.inject:1"/>
   <library
       name="com.google.dagger:dagger-lint-aar:2.50@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/4ed28fbbbc362d8e25f66ddd87b0839e/transformed/dagger-lint-aar-2.50/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/19c454ae5f1e062665e47c55ad056a3e/transformed/dagger-lint-aar-2.50/jars/classes.jar"
       resolved="com.google.dagger:dagger-lint-aar:2.50"
-      folder="/home/bojack/.gradle/caches/transforms-3/4ed28fbbbc362d8e25f66ddd87b0839e/transformed/dagger-lint-aar-2.50"
+      folder="/home/bojack/.gradle/caches/transforms-3/19c454ae5f1e062665e47c55ad056a3e/transformed/dagger-lint-aar-2.50"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -1031,10 +1026,10 @@
       jars="/home/bojack/.gradle/caches/modules-2/files-2.1/androidx.constraintlayout/constraintlayout-solver/2.0.1/30988fe2d77f3fe3bf7551bb8a8b795fad7e7226/constraintlayout-solver-2.0.1.jar"
       resolved="androidx.constraintlayout:constraintlayout-solver:2.0.1"/>
   <library
-      name="androidx.compose.material:material-android:1.6.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/4aa9b35aa9d1d840310b987fa43807b7/transformed/material-release/jars/classes.jar"
-      resolved="androidx.compose.material:material-android:1.6.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/4aa9b35aa9d1d840310b987fa43807b7/transformed/material-release"
+      name="androidx.compose.material:material-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/34a6050d3324928d45a17bfefbc7a71c/transformed/material-release/jars/classes.jar"
+      resolved="androidx.compose.material:material-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/34a6050d3324928d45a17bfefbc7a71c/transformed/material-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -1044,10 +1039,10 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.emoji2:emoji2-views-helper:1.3.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/fa031b276b65e2138227af6efd6f5d58/transformed/emoji2-views-helper-1.3.0/jars/classes.jar"
-      resolved="androidx.emoji2:emoji2-views-helper:1.3.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/fa031b276b65e2138227af6efd6f5d58/transformed/emoji2-views-helper-1.3.0"
+      name="androidx.compose.ui:ui-util-android:1.5.4@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/334100ec207697042022c4d214d5f355/transformed/ui-util-release/jars/classes.jar"
+      resolved="androidx.compose.ui:ui-util-android:1.5.4"
+      folder="/home/bojack/.gradle/caches/transforms-3/334100ec207697042022c4d214d5f355/transformed/ui-util-release"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -1057,10 +1052,23 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.emoji2:emoji2:1.3.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/8215c2a682021740dfd70608b73c06d4/transformed/emoji2-1.3.0/jars/classes.jar:/home/bojack/.gradle/caches/transforms-3/8215c2a682021740dfd70608b73c06d4/transformed/emoji2-1.3.0/jars/libs/repackaged.jar"
-      resolved="androidx.emoji2:emoji2:1.3.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/8215c2a682021740dfd70608b73c06d4/transformed/emoji2-1.3.0"
+      name="androidx.emoji2:emoji2-views-helper:1.4.0@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/d8cf65f8b0018cb3a7e9e533c6c42d0f/transformed/emoji2-views-helper-1.4.0/jars/classes.jar"
+      resolved="androidx.emoji2:emoji2-views-helper:1.4.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/d8cf65f8b0018cb3a7e9e533c6c42d0f/transformed/emoji2-views-helper-1.4.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.emoji2:emoji2:1.4.0@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/2bac244325c486e4fa8c464fd0432908/transformed/emoji2-1.4.0/jars/classes.jar:/home/bojack/.gradle/caches/transforms-3/2bac244325c486e4fa8c464fd0432908/transformed/emoji2-1.4.0/jars/libs/repackaged.jar"
+      resolved="androidx.emoji2:emoji2:1.4.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/2bac244325c486e4fa8c464fd0432908/transformed/emoji2-1.4.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -1071,22 +1079,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.lifecycle:lifecycle-process:2.7.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/28dbaa699be176ddece07884f020b84c/transformed/lifecycle-process-2.7.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/fa959d9b01cbadff6d6c5dc4b579ed77/transformed/lifecycle-process-2.7.0/jars/classes.jar"
       resolved="androidx.lifecycle:lifecycle-process:2.7.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/28dbaa699be176ddece07884f020b84c/transformed/lifecycle-process-2.7.0"
-      manifest="AndroidManifest.xml"
-      resFolder="res"
-      assetsFolder="assets"
-      lintJar="lint.jar"
-      publicResources="public.txt"
-      symbolFile="R.txt"
-      externalAnnotations="annotations.zip"
-      proguardRules="proguard.txt"/>
-  <library
-      name="androidx.autofill:autofill:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/2f90c0924dec8d4c509c12ceae390a82/transformed/autofill-1.0.0/jars/classes.jar"
-      resolved="androidx.autofill:autofill:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/2f90c0924dec8d4c509c12ceae390a82/transformed/autofill-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/fa959d9b01cbadff6d6c5dc4b579ed77/transformed/lifecycle-process-2.7.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -1097,9 +1092,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.customview:customview-poolingcontainer:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/1ef3b49a18adbf4b47f23112056b48fe/transformed/customview-poolingcontainer-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/2297a60625ba71dff452a1f3a7193ff0/transformed/customview-poolingcontainer-1.0.0/jars/classes.jar"
       resolved="androidx.customview:customview-poolingcontainer:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/1ef3b49a18adbf4b47f23112056b48fe/transformed/customview-poolingcontainer-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/2297a60625ba71dff452a1f3a7193ff0/transformed/customview-poolingcontainer-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -1109,14 +1104,23 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
-      name="androidx.collection:collection-ktx:1.4.0@jar"
-      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-ktx/1.4.0/2ad14aed781c4a73ed4dbb421966d408a0a06686/collection-ktx-1.4.0.jar"
-      resolved="androidx.collection:collection-ktx:1.4.0"/>
+      name="androidx.autofill:autofill:1.0.0@aar"
+      jars="/home/bojack/.gradle/caches/transforms-3/90e9f1becd3b54325bf4f6f55ea5fdd0/transformed/autofill-1.0.0/jars/classes.jar"
+      resolved="androidx.autofill:autofill:1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/90e9f1becd3b54325bf4f6f55ea5fdd0/transformed/autofill-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
   <library
       name="androidx.profileinstaller:profileinstaller:1.3.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/c762e686f6c490e3e712984d240c29ac/transformed/profileinstaller-1.3.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/b4ec64d2e138cd52f920a296d99e69b9/transformed/profileinstaller-1.3.0/jars/classes.jar"
       resolved="androidx.profileinstaller:profileinstaller:1.3.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/c762e686f6c490e3e712984d240c29ac/transformed/profileinstaller-1.3.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/b4ec64d2e138cd52f920a296d99e69b9/transformed/profileinstaller-1.3.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -1125,15 +1129,19 @@
       symbolFile="R.txt"
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
+  <library
+      name="androidx.collection:collection-ktx:1.1.0@jar"
+      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-ktx/1.1.0/f807b2f366f7b75142a67d2f3c10031065b5168/collection-ktx-1.1.0.jar"
+      resolved="androidx.collection:collection-ktx:1.1.0"/>
   <library
       name="androidx.concurrent:concurrent-futures:1.1.0@jar"
       jars="/home/bojack/.gradle/caches/modules-2/files-2.1/androidx.concurrent/concurrent-futures/1.1.0/50b7fb98350d5f42a4e49704b03278542293ba48/concurrent-futures-1.1.0.jar"
       resolved="androidx.concurrent:concurrent-futures:1.1.0"/>
   <library
       name="androidx.startup:startup-runtime:1.1.1@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/69bd0e9969d80ac86551deedd8edfd38/transformed/startup-runtime-1.1.1/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/0ab9ed78051831e5d096f84faadcbe36/transformed/startup-runtime-1.1.1/jars/classes.jar"
       resolved="androidx.startup:startup-runtime:1.1.1"
-      folder="/home/bojack/.gradle/caches/transforms-3/69bd0e9969d80ac86551deedd8edfd38/transformed/startup-runtime-1.1.1"
+      folder="/home/bojack/.gradle/caches/transforms-3/0ab9ed78051831e5d096f84faadcbe36/transformed/startup-runtime-1.1.1"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -1144,9 +1152,9 @@
       proguardRules="proguard.txt"/>
   <library
       name="androidx.tracing:tracing:1.0.0@aar"
-      jars="/home/bojack/.gradle/caches/transforms-3/a0c32f646dff12dc7c777118b873a46c/transformed/tracing-1.0.0/jars/classes.jar"
+      jars="/home/bojack/.gradle/caches/transforms-3/b49fba39113ee8973fceedd4abab6424/transformed/tracing-1.0.0/jars/classes.jar"
       resolved="androidx.tracing:tracing:1.0.0"
-      folder="/home/bojack/.gradle/caches/transforms-3/a0c32f646dff12dc7c777118b873a46c/transformed/tracing-1.0.0"
+      folder="/home/bojack/.gradle/caches/transforms-3/b49fba39113ee8973fceedd4abab6424/transformed/tracing-1.0.0"
       manifest="AndroidManifest.xml"
       resFolder="res"
       assetsFolder="assets"
@@ -1167,17 +1175,17 @@
       name=":@@:app::debug"
       project=":app"/>
   <library
-      name="org.jetbrains.kotlinx:kotlinx-coroutines-test-jvm:1.7.3@jar"
-      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-test-jvm/1.7.3/89e34400f452dab68fbb3caa66d854c89aaafa07/kotlinx-coroutines-test-jvm-1.7.3.jar"
-      resolved="org.jetbrains.kotlinx:kotlinx-coroutines-test-jvm:1.7.3"/>
+      name="org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3@jar"
+      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.7.3/38d9cad3a0b03a10453b56577984bdeb48edeed5/kotlinx-coroutines-android-1.7.3.jar"
+      resolved="org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3"/>
   <library
       name="org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.7.3@jar"
       jars="/home/bojack/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.7.3/2b09627576f0989a436a00a4a54b55fa5026fb86/kotlinx-coroutines-core-jvm-1.7.3.jar"
       resolved="org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.7.3"/>
   <library
-      name="org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3@jar"
-      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.7.3/38d9cad3a0b03a10453b56577984bdeb48edeed5/kotlinx-coroutines-android-1.7.3.jar"
-      resolved="org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3"/>
+      name="org.jetbrains.kotlinx:kotlinx-coroutines-test-jvm:1.7.3@jar"
+      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-test-jvm/1.7.3/89e34400f452dab68fbb3caa66d854c89aaafa07/kotlinx-coroutines-test-jvm-1.7.3.jar"
+      resolved="org.jetbrains.kotlinx:kotlinx-coroutines-test-jvm:1.7.3"/>
   <library
       name="io.mockk:mockk-jvm:1.13.9@jar"
       jars="/home/bojack/.gradle/caches/modules-2/files-2.1/io.mockk/mockk-jvm/1.13.9/9e10e500942f0b5426c92931333bfc6443804759/mockk-jvm-1.13.9.jar"
@@ -1198,14 +1206,6 @@
       name="io.mockk:mockk-core-jvm:1.13.9@jar"
       jars="/home/bojack/.gradle/caches/modules-2/files-2.1/io.mockk/mockk-core-jvm/1.13.9/dc364eedf969b11952af014c62f8275f72af959d/mockk-core-jvm-1.13.9.jar"
       resolved="io.mockk:mockk-core-jvm:1.13.9"/>
-  <library
-      name="org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10@jar"
-      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk8/1.9.10/c7510d64a83411a649c76f2778304ddf71d7437b/kotlin-stdlib-jdk8-1.9.10.jar"
-      resolved="org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10"/>
-  <library
-      name="org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10@jar"
-      jars="/home/bojack/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk7/1.9.10/bc5bfc2690338defd5195b05c57562f2194eeb10/kotlin-stdlib-jdk7-1.9.10.jar"
-      resolved="org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10"/>
   <library
       name="junit:junit:4.13.2@jar"
       jars="/home/bojack/.gradle/caches/modules-2/files-2.1/junit/junit/4.13.2/8ac9e16d933b6fb43bc7f576336b8f4d7eb5ba12/junit-4.13.2.jar"

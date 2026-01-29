@@ -7,7 +7,7 @@
     mergedManifest="build/intermediates/merged_manifest/release/AndroidManifest.xml"
     proguardFiles="build/intermediates/default_proguard_files/global/proguard-android-optimize.txt-8.2.2:proguard-rules.pro"
     partialResultsDir="build/intermediates/lint_vital_partial_results/release/out"
-    desugaredMethodsFiles="/home/bojack/.gradle/caches/transforms-3/8579d88b10b03e921c1cfc5ea1ff3afe/transformed/D8BackportedDesugaredMethods.txt">
+    desugaredMethodsFiles="/home/bojack/.gradle/caches/transforms-3/7b94a8d2fe9412adc0a49a48bdd173b6/transformed/D8BackportedDesugaredMethods.txt">
   <buildFeatures
       namespacing="REQUIRED"/>
   <sourceProviders>
@@ -27,6 +27,6 @@
       applicationId="com.taskwise"
       generatedSourceFolders="build/generated/ksp/release/java:build/generated/ksp/release/kotlin:build/generated/ap_generated_sources/release/out"
       generatedResourceFolders="build/generated/res/resValues/release"
-      desugaredMethodsFiles="/home/bojack/.gradle/caches/transforms-3/8579d88b10b03e921c1cfc5ea1ff3afe/transformed/D8BackportedDesugaredMethods.txt">
+      desugaredMethodsFiles="/home/bojack/.gradle/caches/transforms-3/7b94a8d2fe9412adc0a49a48bdd173b6/transformed/D8BackportedDesugaredMethods.txt">
   </artifact>
 </variant>

@@ -4,6 +4,7 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.taskwise.presentation.ui.screens.add.AddTaskScreen
 import com.taskwise.presentation.ui.screens.home.HomeScreen
 
 @Composable
@@ -25,9 +26,11 @@ fun NavGraph() {
                 onNavigateToSettings = { navController.navigate(Screen.Settings.route) }
             )
         }
-        composable(Screen.AddTask.route) {
-            // TODO: AddEditTaskScreen will be implemented later
-            androidx.compose.material3.Text("Add Task Screen - Coming Soon")
+        composable(Screen.AddTask.route) { _ ->
+            AddTaskScreen(
+                onNavigateBack = { navController.popBackStack() },
+                onTaskSaved = { navController.popBackStack() }
+            )
         }
         composable(Screen.EditTask.route) {
             // TODO: AddEditTaskScreen will be implemented later

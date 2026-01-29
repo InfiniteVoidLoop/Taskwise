@@ -4,7 +4,7 @@
             "outputFile": "com.taskwise.app-mergeDebugResources-69:/values-v16/values-v16.xml",
             "map": [
                 {
-                    "source": "/home/bojack/.gradle/caches/transforms-3/f0397df66c0d219c6bb0e64836cf48c0/transformed/appcompat-1.6.1/res/values-v16/values-v16.xml",
+                    "source": "/home/bojack/.gradle/caches/transforms-3/aa8240e98b3521895f0e863fe86b1804/transformed/appcompat-1.6.1/res/values-v16/values-v16.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
@@ -23,7 +23,7 @@
                     }
                 },
                 {
-                    "source": "/home/bojack/.gradle/caches/transforms-3/2565a6518ac0868e9d9edc1db5dd9ab3/transformed/core-1.12.0/res/values-v16/values-v16.xml",
+                    "source": "/home/bojack/.gradle/caches/transforms-3/7d8dad92638504a3b985a57bb2b553f8/transformed/core-1.12.0/res/values-v16/values-v16.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
