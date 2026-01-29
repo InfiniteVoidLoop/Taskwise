@@ -1,0 +1,247 @@
+/home/bojack/.gradle/caches/transforms-3/1a010df1ce764fa2cdd9f6dde28bfe05/transformed/runtime-release/jars/lint.jar: Warning: Library lint checks reference invalid APIs; these checks will be skipped!
+
+Lint found an issue registry (androidx.compose.runtime.lint.RuntimeIssueRegistry)
+which contains some references to invalid API:
+org.jetbrains.kotlin.analysis.api.session.KtAnalysisSessionProvider: org.jetbrains.kotlin.analysis.api.lifetime.KtLifetimeTokenFactory getTokenFactory()
+(Referenced from androidx/compose/runtime/lint/AutoboxingStateCreationDetector.class)
+
+Therefore, this lint check library is not included
+in analysis. This affects the following lint checks:
+AutoboxingStateValueProperty
+AutoboxingStateCreation
+CoroutineCreationDuringComposition
+FlowOperatorInvokedInComposition
+ComposableLambdaParameterNaming
+ComposableLambdaParameterPosition
+ComposableNaming
+StateFlowValueCalledInComposition
+CompositionLocalNaming
+MutableCollectionMutableState
+ProduceStateDoesNotAssignValue
+RememberReturnType
+OpaqueUnitKey
+UnrememberedMutableState
+
+To use this lint check, upgrade to a more recent version
+of the library. [ObsoleteLintCustomCheck]
+
+   Explanation for issues of type "ObsoleteLintCustomCheck":
+   Lint can be extended with "custom checks": additional checks implemented by
+   developers and libraries to for example enforce specific API usages
+   required by a library or a company coding style guideline.
+
+   The Lint APIs are not yet stable, so these checks may either cause a
+   performance degradation, or stop working, or provide wrong results.
+
+   This warning flags custom lint checks that are found to be using obsolete
+   APIs and will need to be updated to run in the current lint environment.
+
+   It may also flag issues found to be using a newer version of the API,
+   meaning that you need to use a newer version of lint (or Android Studio or
+   Gradle plugin etc) to work with these checks.
+
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:15: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk = 34
+        ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application runs on a version of Android that is more recent than
+   your targetSdkVersion specifies that it has been tested with, various
+   compatibility modes kick in. This ensures that your application continues
+   to work, but it may look out of place. For example, if the targetSdkVersion
+   is less than 14, your app may get an option button in the UI.
+
+   To fix this issue, set the targetSdkVersion to the highest available value.
+   Then test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:61: Warning: A newer version of androidx.core:core-ktx than 1.12.0 is available: 1.17.0 [GradleDependency]
+    implementation("androidx.core:core-ktx:1.12.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:62: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.7.0 is available: 2.10.0 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:63: Warning: A newer version of androidx.activity:activity-compose than 1.8.2 is available: 1.12.3 [GradleDependency]
+    implementation("androidx.activity:activity-compose:1.8.2")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:70: Warning: A newer version of androidx.navigation:navigation-compose than 2.7.6 is available: 2.9.7 [GradleDependency]
+    implementation("androidx.navigation:navigation-compose:2.7.6")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:72: Warning: A newer version of androidx.hilt:hilt-navigation-compose than 1.2.0 is available: 1.3.0 [GradleDependency]
+    implementation("androidx.hilt:hilt-navigation-compose:1.2.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:74: Warning: A newer version of com.google.android.material:material than 1.11.0 is available: 1.13.0 [GradleDependency]
+    implementation("com.google.android.material:material:1.11.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:76: Warning: A newer version of com.google.dagger:hilt-android than 2.50 is available: 2.51 [GradleDependency]
+    implementation("com.google.dagger:hilt-android:2.50")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:77: Warning: A newer version of com.google.dagger:hilt-android-compiler than 2.50 is available: 2.51 [GradleDependency]
+    ksp("com.google.dagger:hilt-android-compiler:2.50")
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:79: Warning: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.4 [GradleDependency]
+    implementation("androidx.room:room-runtime:2.6.1")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:80: Warning: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.4 [GradleDependency]
+    implementation("androidx.room:room-ktx:2.6.1")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:81: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.4 [GradleDependency]
+    ksp("androidx.room:room-compiler:2.6.1")
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:83: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.7.0 is available: 2.10.0 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:84: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.7.0 is available: 2.10.0 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.7.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:87: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.7.3 is available: 1.8.0 [GradleDependency]
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.7.3")
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:90: Warning: A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0 [GradleDependency]
+    androidTestImplementation("androidx.test.ext:junit:1.1.5")
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:91: Warning: A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0 [GradleDependency]
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/build.gradle.kts:93: Warning: A newer version of androidx.room:room-testing than 2.6.1 is available: 2.8.4 [GradleDependency]
+    androidTestImplementation("androidx.room:room-testing:2.6.1")
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/themes.xml:14: Warning: Unnecessary; SDK_INT is always >= 21 [ObsoleteSdkInt]
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+                                            ~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml:3: Warning: The resource R.color.purple_200 appears to be unused [UnusedResources]
+    <color name="purple_200">#FFBB86FC</color>
+           ~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml:12: Warning: The resource R.color.category_working appears to be unused [UnusedResources]
+    <color name="category_working">#FF2196F3</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml:13: Warning: The resource R.color.category_learning appears to be unused [UnusedResources]
+    <color name="category_learning">#FF9C27B0</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml:14: Warning: The resource R.color.category_health appears to be unused [UnusedResources]
+    <color name="category_health">#FF4CAF50</color>
+           ~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml:15: Warning: The resource R.color.category_entertaining appears to be unused [UnusedResources]
+    <color name="category_entertaining">#FFFF9800</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml:16: Warning: The resource R.color.category_others appears to be unused [UnusedResources]
+    <color name="category_others">#FF607D8B</color>
+           ~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:4: Warning: The resource R.string.add_task appears to be unused [UnusedResources]
+    <string name="add_task">Add Task</string>
+            ~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:5: Warning: The resource R.string.edit_task appears to be unused [UnusedResources]
+    <string name="edit_task">Edit Task</string>
+            ~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:6: Warning: The resource R.string.delete_task appears to be unused [UnusedResources]
+    <string name="delete_task">Delete Task</string>
+            ~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:7: Warning: The resource R.string.complete_task appears to be unused [UnusedResources]
+    <string name="complete_task">Mark Complete</string>
+            ~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:8: Warning: The resource R.string.save appears to be unused [UnusedResources]
+    <string name="save">Save</string>
+            ~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:9: Warning: The resource R.string.cancel appears to be unused [UnusedResources]
+    <string name="cancel">Cancel</string>
+            ~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:10: Warning: The resource R.string.title appears to be unused [UnusedResources]
+    <string name="title">Title</string>
+            ~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:11: Warning: The resource R.string.description appears to be unused [UnusedResources]
+    <string name="description">Description</string>
+            ~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:12: Warning: The resource R.string.category appears to be unused [UnusedResources]
+    <string name="category">Category</string>
+            ~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:13: Warning: The resource R.string.due_date appears to be unused [UnusedResources]
+    <string name="due_date">Due Date</string>
+            ~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:14: Warning: The resource R.string.no_tasks appears to be unused [UnusedResources]
+    <string name="no_tasks">No tasks yet</string>
+            ~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:15: Warning: The resource R.string.add_first_task appears to be unused [UnusedResources]
+    <string name="add_first_task">Add your first task</string>
+            ~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:16: Warning: The resource R.string.search_tasks appears to be unused [UnusedResources]
+    <string name="search_tasks">Search tasks</string>
+            ~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:17: Warning: The resource R.string.filter_by_category appears to be unused [UnusedResources]
+    <string name="filter_by_category">Filter by category</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:18: Warning: The resource R.string.all_categories appears to be unused [UnusedResources]
+    <string name="all_categories">All Categories</string>
+            ~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:19: Warning: The resource R.string.home appears to be unused [UnusedResources]
+    <string name="home">Home</string>
+            ~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:20: Warning: The resource R.string.calendar appears to be unused [UnusedResources]
+    <string name="calendar">Calendar</string>
+            ~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:21: Warning: The resource R.string.progress appears to be unused [UnusedResources]
+    <string name="progress">Progress</string>
+            ~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:22: Warning: The resource R.string.settings appears to be unused [UnusedResources]
+    <string name="settings">Settings</string>
+            ~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:23: Warning: The resource R.string.light_theme appears to be unused [UnusedResources]
+    <string name="light_theme">Light</string>
+            ~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:24: Warning: The resource R.string.dark_theme appears to be unused [UnusedResources]
+    <string name="dark_theme">Dark</string>
+            ~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:25: Warning: The resource R.string.system_theme appears to be unused [UnusedResources]
+    <string name="system_theme">System</string>
+            ~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+/home/bojack/Code/Taskwise/android/app/src/main/AndroidManifest.xml:8: Warning: Should explicitly set android:icon, there is no default [MissingApplicationIcon]
+    <application
+     ~~~~~~~~~~~
+
+   Explanation for issues of type "MissingApplicationIcon":
+   You should set an icon for the application as whole because there is no
+   default. This attribute must be set as a reference to a drawable resource
+   containing the image (for example @drawable/icon).
+
+   https://developer.android.com/studio/publish/preparing#publishing-configure
+
+0 errors, 49 warnings
