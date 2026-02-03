@@ -1304,11 +1304,6 @@ color cardview_dark_background
 color cardview_light_background
 color cardview_shadow_end_color
 color cardview_shadow_start_color
-color category_entertaining
-color category_health
-color category_learning
-color category_others
-color category_working
 color design_bottom_navigation_shadow_color
 color design_box_stroke_color
 color design_dark_default_color_background
@@ -2018,7 +2013,6 @@ color primary_text_default_material_dark
 color primary_text_default_material_light
 color primary_text_disabled_material_dark
 color primary_text_disabled_material_light
-color purple_200
 color purple_500
 color purple_700
 color ripple_material_dark
@@ -3727,6 +3721,7 @@ string call_notification_incoming_text
 string call_notification_ongoing_text
 string call_notification_screening_text
 string cancel
+string categories
 string category
 string character_counter_content_description
 string character_counter_overflowed_content_description
@@ -3736,6 +3731,9 @@ string close_drawer
 string close_sheet
 string collapsed
 string complete_task
+string completed_today
+string created_today
+string daily_log
 string dark_theme
 string date_input_headline
 string date_input_headline_description
@@ -3893,6 +3891,8 @@ string mtrl_timepicker_cancel
 string mtrl_timepicker_confirm
 string navigation_menu
 string no_tasks
+string no_tasks_completed
+string no_tasks_created
 string not_selected
 string off
 string on
@@ -3905,6 +3905,7 @@ string progress
 string range_end
 string range_start
 string save
+string save_changes
 string search_bar_search
 string search_menu_title
 string search_tasks

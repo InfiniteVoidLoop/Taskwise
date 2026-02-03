@@ -1,10 +1,16 @@
 package com.taskwise.presentation.ui.navigation
 
 import androidx.compose.runtime.Composable
+import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
 import com.taskwise.presentation.ui.screens.add.AddTaskScreen
+import com.taskwise.presentation.ui.screens.categories.ManageCategoriesScreen
+import com.taskwise.presentation.ui.screens.date.TasksByDateScreen
+import com.taskwise.presentation.ui.screens.daily.DailyLogScreen
+import com.taskwise.presentation.ui.screens.edit.EditTaskScreen
 import com.taskwise.presentation.ui.screens.home.HomeScreen
 
 @Composable
@@ -17,24 +23,79 @@ fun NavGraph() {
     ) {
         composable(Screen.Home.route) {
             HomeScreen(
-                onNavigateToAddTask = { navController.navigate(Screen.AddTask.createRoute()) },
+                onNavigateToAddTask = { parentId ->
+                    navController.navigate(Screen.AddTask.createRoute(parentId = parentId))
+                },
                 onNavigateToEditTask = { taskId ->
                     navController.navigate(Screen.EditTask.createRoute(taskId))
                 },
-                onNavigateToCalendar = { navController.navigate(Screen.Calendar.route) },
-                onNavigateToProgress = { navController.navigate(Screen.Progress.route) },
-                onNavigateToSettings = { navController.navigate(Screen.Settings.route) }
+                onNavigateToDailyLog = { dateMillis ->
+                    navController.navigate(Screen.DailyLog.createRoute(dateMillis))
+                },
+                onNavigateToTasksByDate = { dateMillis ->
+                    navController.navigate(Screen.TasksByDate.createRoute(dateMillis))
+                },
+                onNavigateToCategories = { navController.navigate(Screen.Categories.route) }
             )
         }
-        composable(Screen.AddTask.route) { _ ->
+        composable(
+            route = Screen.AddTask.route,
+            arguments = listOf(
+                navArgument("date") {
+                    type = NavType.LongType
+                    defaultValue = -1L
+                },
+                navArgument("parentId") {
+                    type = NavType.LongType
+                    defaultValue = -1L
+                }
+            )
+        ) { _ ->
             AddTaskScreen(
                 onNavigateBack = { navController.popBackStack() },
                 onTaskSaved = { navController.popBackStack() }
             )
         }
         composable(Screen.EditTask.route) {
-            // TODO: AddEditTaskScreen will be implemented later
-            androidx.compose.material3.Text("Edit Task Screen - Coming Soon")
+            EditTaskScreen(
+                onNavigateBack = { navController.popBackStack() },
+                onTaskSaved = { navController.popBackStack() }
+            )
+        }
+        composable(
+            route = Screen.DailyLog.route,
+            arguments = listOf(
+                navArgument("date") {
+                    type = NavType.LongType
+                    defaultValue = -1L
+                }
+            )
+        ) { backStackEntry ->
+            val dateArg = backStackEntry.arguments?.getLong("date") ?: -1L
+            DailyLogScreen(
+                onNavigateBack = { navController.popBackStack() },
+                initialDateMillis = dateArg.takeIf { it != -1L }
+            )
+        }
+        composable(
+            route = Screen.TasksByDate.route,
+            arguments = listOf(
+                navArgument("date") {
+                    type = NavType.LongType
+                    defaultValue = -1L
+                }
+            )
+        ) { backStackEntry ->
+            val dateArg = backStackEntry.arguments?.getLong("date") ?: -1L
+            TasksByDateScreen(
+                onNavigateBack = { navController.popBackStack() },
+                initialDateMillis = dateArg.takeIf { it != -1L }
+            )
+        }
+        composable(Screen.Categories.route) {
+            ManageCategoriesScreen(
+                onNavigateBack = { navController.popBackStack() }
+            )
         }
         composable(Screen.Calendar.route) {
             // TODO: CalendarScreen will be implemented later

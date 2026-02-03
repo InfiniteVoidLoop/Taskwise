@@ -3,9 +3,12 @@
     <string name="app_name">Taskwise</string>
     <string name="add_task">Add Task</string>
     <string name="edit_task">Edit Task</string>
+    <string name="daily_log">Daily Log</string>
+    <string name="categories">Categories</string>
     <string name="delete_task">Delete Task</string>
     <string name="complete_task">Mark Complete</string>
     <string name="save">Save</string>
+    <string name="save_changes">Save Changes</string>
     <string name="cancel">Cancel</string>
     <string name="title">Title</string>
     <string name="description">Description</string>
@@ -16,6 +19,10 @@
     <string name="search_tasks">Search tasks</string>
     <string name="filter_by_category">Filter by category</string>
     <string name="all_categories">All Categories</string>
+    <string name="created_today">Created Today</string>
+    <string name="completed_today">Completed Today</string>
+    <string name="no_tasks_created">No tasks created</string>
+    <string name="no_tasks_completed">No tasks completed</string>
     <string name="home">Home</string>
     <string name="calendar">Calendar</string>
     <string name="progress">Progress</string>

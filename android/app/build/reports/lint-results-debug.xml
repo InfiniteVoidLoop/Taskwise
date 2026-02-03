@@ -310,102 +310,6 @@
     <issue
         id="UnusedResources"
         severity="Warning"
-        message="The resource `R.color.purple_200` appears to be unused"
-        category="Performance"
-        priority="3"
-        summary="Unused resources"
-        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
-        errorLine1="    &lt;color name=&quot;purple_200&quot;>#FFBB86FC&lt;/color>"
-        errorLine2="           ~~~~~~~~~~~~~~~~~">
-        <location
-            file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml"
-            line="3"
-            column="12"/>
-    </issue>
-
-    <issue
-        id="UnusedResources"
-        severity="Warning"
-        message="The resource `R.color.category_working` appears to be unused"
-        category="Performance"
-        priority="3"
-        summary="Unused resources"
-        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
-        errorLine1="    &lt;color name=&quot;category_working&quot;>#FF2196F3&lt;/color>"
-        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml"
-            line="12"
-            column="12"/>
-    </issue>
-
-    <issue
-        id="UnusedResources"
-        severity="Warning"
-        message="The resource `R.color.category_learning` appears to be unused"
-        category="Performance"
-        priority="3"
-        summary="Unused resources"
-        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
-        errorLine1="    &lt;color name=&quot;category_learning&quot;>#FF9C27B0&lt;/color>"
-        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml"
-            line="13"
-            column="12"/>
-    </issue>
-
-    <issue
-        id="UnusedResources"
-        severity="Warning"
-        message="The resource `R.color.category_health` appears to be unused"
-        category="Performance"
-        priority="3"
-        summary="Unused resources"
-        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
-        errorLine1="    &lt;color name=&quot;category_health&quot;>#FF4CAF50&lt;/color>"
-        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml"
-            line="14"
-            column="12"/>
-    </issue>
-
-    <issue
-        id="UnusedResources"
-        severity="Warning"
-        message="The resource `R.color.category_entertaining` appears to be unused"
-        category="Performance"
-        priority="3"
-        summary="Unused resources"
-        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
-        errorLine1="    &lt;color name=&quot;category_entertaining&quot;>#FFFF9800&lt;/color>"
-        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml"
-            line="15"
-            column="12"/>
-    </issue>
-
-    <issue
-        id="UnusedResources"
-        severity="Warning"
-        message="The resource `R.color.category_others` appears to be unused"
-        category="Performance"
-        priority="3"
-        summary="Unused resources"
-        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
-        errorLine1="    &lt;color name=&quot;category_others&quot;>#FF607D8B&lt;/color>"
-        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml"
-            line="16"
-            column="12"/>
-    </issue>
-
-    <issue
-        id="UnusedResources"
-        severity="Warning"
         message="The resource `R.string.add_task` appears to be unused"
         category="Performance"
         priority="3"
@@ -438,6 +342,22 @@
     <issue
         id="UnusedResources"
         severity="Warning"
+        message="The resource `R.string.daily_log` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
+        errorLine1="    &lt;string name=&quot;daily_log&quot;>Daily Log&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~">
+        <location
+            file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
+            line="6"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        severity="Warning"
         message="The resource `R.string.delete_task` appears to be unused"
         category="Performance"
         priority="3"
@@ -447,7 +367,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="6"
+            line="7"
             column="13"/>
     </issue>
 
@@ -463,7 +383,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="7"
+            line="8"
             column="13"/>
     </issue>
 
@@ -479,7 +399,23 @@
         errorLine2="            ~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="8"
+            line="9"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        severity="Warning"
+        message="The resource `R.string.save_changes` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
+        errorLine1="    &lt;string name=&quot;save_changes&quot;>Save Changes&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
+            line="10"
             column="13"/>
     </issue>
 
@@ -495,7 +431,7 @@
         errorLine2="            ~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="9"
+            line="11"
             column="13"/>
     </issue>
 
@@ -511,7 +447,7 @@
         errorLine2="            ~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="10"
+            line="12"
             column="13"/>
     </issue>
 
@@ -527,7 +463,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="11"
+            line="13"
             column="13"/>
     </issue>
 
@@ -543,7 +479,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="12"
+            line="14"
             column="13"/>
     </issue>
 
@@ -559,7 +495,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="13"
+            line="15"
             column="13"/>
     </issue>
 
@@ -575,7 +511,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="14"
+            line="16"
             column="13"/>
     </issue>
 
@@ -591,7 +527,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="15"
+            line="17"
             column="13"/>
     </issue>
 
@@ -607,7 +543,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="16"
+            line="18"
             column="13"/>
     </issue>
 
@@ -623,7 +559,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="17"
+            line="19"
             column="13"/>
     </issue>
 
@@ -639,7 +575,71 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="18"
+            line="20"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        severity="Warning"
+        message="The resource `R.string.created_today` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
+        errorLine1="    &lt;string name=&quot;created_today&quot;>Created Today&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
+            line="21"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        severity="Warning"
+        message="The resource `R.string.completed_today` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
+        errorLine1="    &lt;string name=&quot;completed_today&quot;>Completed Today&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
+            line="22"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        severity="Warning"
+        message="The resource `R.string.no_tasks_created` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
+        errorLine1="    &lt;string name=&quot;no_tasks_created&quot;>No tasks created&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
+            line="23"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        severity="Warning"
+        message="The resource `R.string.no_tasks_completed` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property lint.unused-resources.include-tests =true, and to exclude them (usually for performance reasons), use lint.unused-resources.exclude-tests =true.&#xA;,"
+        errorLine1="    &lt;string name=&quot;no_tasks_completed&quot;>No tasks completed&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
+            line="24"
             column="13"/>
     </issue>
 
@@ -655,7 +655,7 @@
         errorLine2="            ~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="19"
+            line="25"
             column="13"/>
     </issue>
 
@@ -671,7 +671,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="20"
+            line="26"
             column="13"/>
     </issue>
 
@@ -687,7 +687,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="21"
+            line="27"
             column="13"/>
     </issue>
 
@@ -703,7 +703,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="22"
+            line="28"
             column="13"/>
     </issue>
 
@@ -719,7 +719,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="23"
+            line="29"
             column="13"/>
     </issue>
 
@@ -735,7 +735,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="24"
+            line="30"
             column="13"/>
     </issue>
 
@@ -751,7 +751,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml"
-            line="25"
+            line="31"
             column="13"/>
     </issue>
 

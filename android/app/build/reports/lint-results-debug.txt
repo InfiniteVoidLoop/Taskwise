@@ -92,88 +92,88 @@
    where the version qualifier is less than or equal to the minSdkVersion,
    where the contents should be merged into the best folder.
 
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml:3: Warning: The resource R.color.purple_200 appears to be unused [UnusedResources]
-    <color name="purple_200">#FFBB86FC</color>
-           ~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml:12: Warning: The resource R.color.category_working appears to be unused [UnusedResources]
-    <color name="category_working">#FF2196F3</color>
-           ~~~~~~~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml:13: Warning: The resource R.color.category_learning appears to be unused [UnusedResources]
-    <color name="category_learning">#FF9C27B0</color>
-           ~~~~~~~~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml:14: Warning: The resource R.color.category_health appears to be unused [UnusedResources]
-    <color name="category_health">#FF4CAF50</color>
-           ~~~~~~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml:15: Warning: The resource R.color.category_entertaining appears to be unused [UnusedResources]
-    <color name="category_entertaining">#FFFF9800</color>
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/colors.xml:16: Warning: The resource R.color.category_others appears to be unused [UnusedResources]
-    <color name="category_others">#FF607D8B</color>
-           ~~~~~~~~~~~~~~~~~~~~~~
 /home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:4: Warning: The resource R.string.add_task appears to be unused [UnusedResources]
     <string name="add_task">Add Task</string>
             ~~~~~~~~~~~~~~~
 /home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:5: Warning: The resource R.string.edit_task appears to be unused [UnusedResources]
     <string name="edit_task">Edit Task</string>
             ~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:6: Warning: The resource R.string.delete_task appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:6: Warning: The resource R.string.daily_log appears to be unused [UnusedResources]
+    <string name="daily_log">Daily Log</string>
+            ~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:7: Warning: The resource R.string.delete_task appears to be unused [UnusedResources]
     <string name="delete_task">Delete Task</string>
             ~~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:7: Warning: The resource R.string.complete_task appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:8: Warning: The resource R.string.complete_task appears to be unused [UnusedResources]
     <string name="complete_task">Mark Complete</string>
             ~~~~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:8: Warning: The resource R.string.save appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:9: Warning: The resource R.string.save appears to be unused [UnusedResources]
     <string name="save">Save</string>
             ~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:9: Warning: The resource R.string.cancel appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:10: Warning: The resource R.string.save_changes appears to be unused [UnusedResources]
+    <string name="save_changes">Save Changes</string>
+            ~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:11: Warning: The resource R.string.cancel appears to be unused [UnusedResources]
     <string name="cancel">Cancel</string>
             ~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:10: Warning: The resource R.string.title appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:12: Warning: The resource R.string.title appears to be unused [UnusedResources]
     <string name="title">Title</string>
             ~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:11: Warning: The resource R.string.description appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:13: Warning: The resource R.string.description appears to be unused [UnusedResources]
     <string name="description">Description</string>
             ~~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:12: Warning: The resource R.string.category appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:14: Warning: The resource R.string.category appears to be unused [UnusedResources]
     <string name="category">Category</string>
             ~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:13: Warning: The resource R.string.due_date appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:15: Warning: The resource R.string.due_date appears to be unused [UnusedResources]
     <string name="due_date">Due Date</string>
             ~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:14: Warning: The resource R.string.no_tasks appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:16: Warning: The resource R.string.no_tasks appears to be unused [UnusedResources]
     <string name="no_tasks">No tasks yet</string>
             ~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:15: Warning: The resource R.string.add_first_task appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:17: Warning: The resource R.string.add_first_task appears to be unused [UnusedResources]
     <string name="add_first_task">Add your first task</string>
             ~~~~~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:16: Warning: The resource R.string.search_tasks appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:18: Warning: The resource R.string.search_tasks appears to be unused [UnusedResources]
     <string name="search_tasks">Search tasks</string>
             ~~~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:17: Warning: The resource R.string.filter_by_category appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:19: Warning: The resource R.string.filter_by_category appears to be unused [UnusedResources]
     <string name="filter_by_category">Filter by category</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:18: Warning: The resource R.string.all_categories appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:20: Warning: The resource R.string.all_categories appears to be unused [UnusedResources]
     <string name="all_categories">All Categories</string>
             ~~~~~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:19: Warning: The resource R.string.home appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:21: Warning: The resource R.string.created_today appears to be unused [UnusedResources]
+    <string name="created_today">Created Today</string>
+            ~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:22: Warning: The resource R.string.completed_today appears to be unused [UnusedResources]
+    <string name="completed_today">Completed Today</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:23: Warning: The resource R.string.no_tasks_created appears to be unused [UnusedResources]
+    <string name="no_tasks_created">No tasks created</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:24: Warning: The resource R.string.no_tasks_completed appears to be unused [UnusedResources]
+    <string name="no_tasks_completed">No tasks completed</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:25: Warning: The resource R.string.home appears to be unused [UnusedResources]
     <string name="home">Home</string>
             ~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:20: Warning: The resource R.string.calendar appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:26: Warning: The resource R.string.calendar appears to be unused [UnusedResources]
     <string name="calendar">Calendar</string>
             ~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:21: Warning: The resource R.string.progress appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:27: Warning: The resource R.string.progress appears to be unused [UnusedResources]
     <string name="progress">Progress</string>
             ~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:22: Warning: The resource R.string.settings appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:28: Warning: The resource R.string.settings appears to be unused [UnusedResources]
     <string name="settings">Settings</string>
             ~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:23: Warning: The resource R.string.light_theme appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:29: Warning: The resource R.string.light_theme appears to be unused [UnusedResources]
     <string name="light_theme">Light</string>
             ~~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:24: Warning: The resource R.string.dark_theme appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:30: Warning: The resource R.string.dark_theme appears to be unused [UnusedResources]
     <string name="dark_theme">Dark</string>
             ~~~~~~~~~~~~~~~~~
-/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:25: Warning: The resource R.string.system_theme appears to be unused [UnusedResources]
+/home/bojack/Code/Taskwise/android/app/src/main/res/values/strings.xml:31: Warning: The resource R.string.system_theme appears to be unused [UnusedResources]
     <string name="system_theme">System</string>
             ~~~~~~~~~~~~~~~~~~~
 

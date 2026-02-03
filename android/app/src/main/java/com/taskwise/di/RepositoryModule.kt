@@ -1,5 +1,6 @@
 package com.taskwise.di
 
+import com.taskwise.data.local.dao.CategoryDao
 import com.taskwise.data.local.dao.TaskDao
 import com.taskwise.data.local.repository.TaskRepositoryImpl
 import com.taskwise.domain.repository.TaskRepository
@@ -14,7 +15,7 @@ import javax.inject.Singleton
 object RepositoryModule {
     @Provides
     @Singleton
-    fun provideTaskRepository(taskDao: TaskDao): TaskRepository {
-        return TaskRepositoryImpl(taskDao)
+    fun provideTaskRepository(taskDao: TaskDao, categoryDao: CategoryDao): TaskRepository {
+        return TaskRepositoryImpl(taskDao, categoryDao)
     }
 }

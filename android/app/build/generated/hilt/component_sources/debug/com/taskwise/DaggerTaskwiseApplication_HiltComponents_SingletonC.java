@@ -6,19 +6,37 @@ import android.view.View;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.SavedStateHandle;
 import androidx.lifecycle.ViewModel;
+import com.taskwise.data.local.dao.CategoryDao;
 import com.taskwise.data.local.dao.TaskDao;
 import com.taskwise.data.local.database.TaskDatabase;
+import com.taskwise.di.DatabaseModule_ProvideCategoryDaoFactory;
 import com.taskwise.di.DatabaseModule_ProvideTaskDaoFactory;
 import com.taskwise.di.DatabaseModule_ProvideTaskDatabaseFactory;
 import com.taskwise.di.RepositoryModule_ProvideTaskRepositoryFactory;
 import com.taskwise.domain.repository.TaskRepository;
+import com.taskwise.domain.usecase.AddCategoryUseCase;
 import com.taskwise.domain.usecase.AddTaskUseCase;
+import com.taskwise.domain.usecase.ArchiveCategoryUseCase;
 import com.taskwise.domain.usecase.DeleteTaskUseCase;
-import com.taskwise.domain.usecase.GetTasksUseCase;
+import com.taskwise.domain.usecase.GetCategoriesUseCase;
+import com.taskwise.domain.usecase.GetDailyLogUseCase;
+import com.taskwise.domain.usecase.GetTaskByIdUseCase;
+import com.taskwise.domain.usecase.GetTaskTreeUseCase;
+import com.taskwise.domain.usecase.GetTasksByDueDateUseCase;
 import com.taskwise.domain.usecase.ToggleTaskCompletionUseCase;
+import com.taskwise.domain.usecase.UpdateCategoryUseCase;
+import com.taskwise.domain.usecase.UpdateTaskUseCase;
 import com.taskwise.presentation.ui.MainActivity;
 import com.taskwise.presentation.ui.screens.add.AddTaskViewModel;
 import com.taskwise.presentation.ui.screens.add.AddTaskViewModel_HiltModules_KeyModule_ProvideFactory;
+import com.taskwise.presentation.ui.screens.categories.ManageCategoriesViewModel;
+import com.taskwise.presentation.ui.screens.categories.ManageCategoriesViewModel_HiltModules_KeyModule_ProvideFactory;
+import com.taskwise.presentation.ui.screens.daily.DailyLogViewModel;
+import com.taskwise.presentation.ui.screens.daily.DailyLogViewModel_HiltModules_KeyModule_ProvideFactory;
+import com.taskwise.presentation.ui.screens.date.TasksByDateViewModel;
+import com.taskwise.presentation.ui.screens.date.TasksByDateViewModel_HiltModules_KeyModule_ProvideFactory;
+import com.taskwise.presentation.ui.screens.edit.EditTaskViewModel;
+import com.taskwise.presentation.ui.screens.edit.EditTaskViewModel_HiltModules_KeyModule_ProvideFactory;
 import com.taskwise.presentation.ui.screens.home.HomeViewModel;
 import com.taskwise.presentation.ui.screens.home.HomeViewModel_HiltModules_KeyModule_ProvideFactory;
 import dagger.hilt.android.ActivityRetainedLifecycle;
@@ -378,7 +396,7 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
 
     @Override
     public Set<String> getViewModelKeys() {
-      return SetBuilder.<String>newSetBuilder(2).add(AddTaskViewModel_HiltModules_KeyModule_ProvideFactory.provide()).add(HomeViewModel_HiltModules_KeyModule_ProvideFactory.provide()).build();
+      return SetBuilder.<String>newSetBuilder(6).add(AddTaskViewModel_HiltModules_KeyModule_ProvideFactory.provide()).add(DailyLogViewModel_HiltModules_KeyModule_ProvideFactory.provide()).add(EditTaskViewModel_HiltModules_KeyModule_ProvideFactory.provide()).add(HomeViewModel_HiltModules_KeyModule_ProvideFactory.provide()).add(ManageCategoriesViewModel_HiltModules_KeyModule_ProvideFactory.provide()).add(TasksByDateViewModel_HiltModules_KeyModule_ProvideFactory.provide()).build();
     }
 
     @Override
@@ -398,6 +416,8 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
   }
 
   private static final class ViewModelCImpl extends TaskwiseApplication_HiltComponents.ViewModelC {
+    private final SavedStateHandle savedStateHandle;
+
     private final SingletonCImpl singletonCImpl;
 
     private final ActivityRetainedCImpl activityRetainedCImpl;
@@ -406,14 +426,22 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
 
     private Provider<AddTaskViewModel> addTaskViewModelProvider;
 
+    private Provider<DailyLogViewModel> dailyLogViewModelProvider;
+
+    private Provider<EditTaskViewModel> editTaskViewModelProvider;
+
     private Provider<HomeViewModel> homeViewModelProvider;
+
+    private Provider<ManageCategoriesViewModel> manageCategoriesViewModelProvider;
+
+    private Provider<TasksByDateViewModel> tasksByDateViewModelProvider;
 
     private ViewModelCImpl(SingletonCImpl singletonCImpl,
         ActivityRetainedCImpl activityRetainedCImpl, SavedStateHandle savedStateHandleParam,
         ViewModelLifecycle viewModelLifecycleParam) {
       this.singletonCImpl = singletonCImpl;
       this.activityRetainedCImpl = activityRetainedCImpl;
-
+      this.savedStateHandle = savedStateHandleParam;
       initialize(savedStateHandleParam, viewModelLifecycleParam);
 
     }
@@ -422,8 +450,24 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
       return new AddTaskUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
     }
 
-    private GetTasksUseCase getTasksUseCase() {
-      return new GetTasksUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
+    private GetCategoriesUseCase getCategoriesUseCase() {
+      return new GetCategoriesUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
+    }
+
+    private GetTaskTreeUseCase getTaskTreeUseCase() {
+      return new GetTaskTreeUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
+    }
+
+    private GetDailyLogUseCase getDailyLogUseCase() {
+      return new GetDailyLogUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
+    }
+
+    private GetTaskByIdUseCase getTaskByIdUseCase() {
+      return new GetTaskByIdUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
+    }
+
+    private UpdateTaskUseCase updateTaskUseCase() {
+      return new UpdateTaskUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
     }
 
     private DeleteTaskUseCase deleteTaskUseCase() {
@@ -434,16 +478,36 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
       return new ToggleTaskCompletionUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
     }
 
+    private AddCategoryUseCase addCategoryUseCase() {
+      return new AddCategoryUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
+    }
+
+    private UpdateCategoryUseCase updateCategoryUseCase() {
+      return new UpdateCategoryUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
+    }
+
+    private ArchiveCategoryUseCase archiveCategoryUseCase() {
+      return new ArchiveCategoryUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
+    }
+
+    private GetTasksByDueDateUseCase getTasksByDueDateUseCase() {
+      return new GetTasksByDueDateUseCase(singletonCImpl.provideTaskRepositoryProvider.get());
+    }
+
     @SuppressWarnings("unchecked")
     private void initialize(final SavedStateHandle savedStateHandleParam,
         final ViewModelLifecycle viewModelLifecycleParam) {
       this.addTaskViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 0);
-      this.homeViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 1);
+      this.dailyLogViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 1);
+      this.editTaskViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 2);
+      this.homeViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 3);
+      this.manageCategoriesViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 4);
+      this.tasksByDateViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 5);
     }
 
     @Override
     public Map<String, javax.inject.Provider<ViewModel>> getHiltViewModelMap() {
-      return MapBuilder.<String, javax.inject.Provider<ViewModel>>newMapBuilder(2).put("com.taskwise.presentation.ui.screens.add.AddTaskViewModel", ((Provider) addTaskViewModelProvider)).put("com.taskwise.presentation.ui.screens.home.HomeViewModel", ((Provider) homeViewModelProvider)).build();
+      return MapBuilder.<String, javax.inject.Provider<ViewModel>>newMapBuilder(6).put("com.taskwise.presentation.ui.screens.add.AddTaskViewModel", ((Provider) addTaskViewModelProvider)).put("com.taskwise.presentation.ui.screens.daily.DailyLogViewModel", ((Provider) dailyLogViewModelProvider)).put("com.taskwise.presentation.ui.screens.edit.EditTaskViewModel", ((Provider) editTaskViewModelProvider)).put("com.taskwise.presentation.ui.screens.home.HomeViewModel", ((Provider) homeViewModelProvider)).put("com.taskwise.presentation.ui.screens.categories.ManageCategoriesViewModel", ((Provider) manageCategoriesViewModelProvider)).put("com.taskwise.presentation.ui.screens.date.TasksByDateViewModel", ((Provider) tasksByDateViewModelProvider)).build();
     }
 
     @Override
@@ -473,10 +537,22 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
       public T get() {
         switch (id) {
           case 0: // com.taskwise.presentation.ui.screens.add.AddTaskViewModel 
-          return (T) new AddTaskViewModel(viewModelCImpl.addTaskUseCase());
+          return (T) new AddTaskViewModel(viewModelCImpl.addTaskUseCase(), viewModelCImpl.getCategoriesUseCase(), viewModelCImpl.getTaskTreeUseCase(), viewModelCImpl.savedStateHandle);
 
-          case 1: // com.taskwise.presentation.ui.screens.home.HomeViewModel 
-          return (T) new HomeViewModel(viewModelCImpl.getTasksUseCase(), viewModelCImpl.deleteTaskUseCase(), viewModelCImpl.toggleTaskCompletionUseCase());
+          case 1: // com.taskwise.presentation.ui.screens.daily.DailyLogViewModel 
+          return (T) new DailyLogViewModel(viewModelCImpl.getDailyLogUseCase());
+
+          case 2: // com.taskwise.presentation.ui.screens.edit.EditTaskViewModel 
+          return (T) new EditTaskViewModel(viewModelCImpl.getTaskByIdUseCase(), viewModelCImpl.updateTaskUseCase(), viewModelCImpl.getCategoriesUseCase(), viewModelCImpl.getTaskTreeUseCase(), viewModelCImpl.savedStateHandle);
+
+          case 3: // com.taskwise.presentation.ui.screens.home.HomeViewModel 
+          return (T) new HomeViewModel(viewModelCImpl.getTaskTreeUseCase(), viewModelCImpl.deleteTaskUseCase(), viewModelCImpl.toggleTaskCompletionUseCase());
+
+          case 4: // com.taskwise.presentation.ui.screens.categories.ManageCategoriesViewModel 
+          return (T) new ManageCategoriesViewModel(viewModelCImpl.getCategoriesUseCase(), viewModelCImpl.addCategoryUseCase(), viewModelCImpl.updateCategoryUseCase(), viewModelCImpl.archiveCategoryUseCase());
+
+          case 5: // com.taskwise.presentation.ui.screens.date.TasksByDateViewModel 
+          return (T) new TasksByDateViewModel(viewModelCImpl.getTasksByDueDateUseCase());
 
           default: throw new AssertionError(id);
         }
@@ -562,6 +638,8 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
 
     private Provider<TaskDao> provideTaskDaoProvider;
 
+    private Provider<CategoryDao> provideCategoryDaoProvider;
+
     private Provider<TaskRepository> provideTaskRepositoryProvider;
 
     private SingletonCImpl(ApplicationContextModule applicationContextModuleParam) {
@@ -574,6 +652,7 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
     private void initialize(final ApplicationContextModule applicationContextModuleParam) {
       this.provideTaskDatabaseProvider = DoubleCheck.provider(new SwitchingProvider<TaskDatabase>(singletonCImpl, 2));
       this.provideTaskDaoProvider = DoubleCheck.provider(new SwitchingProvider<TaskDao>(singletonCImpl, 1));
+      this.provideCategoryDaoProvider = DoubleCheck.provider(new SwitchingProvider<CategoryDao>(singletonCImpl, 3));
       this.provideTaskRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<TaskRepository>(singletonCImpl, 0));
     }
 
@@ -611,13 +690,16 @@ public final class DaggerTaskwiseApplication_HiltComponents_SingletonC {
       public T get() {
         switch (id) {
           case 0: // com.taskwise.domain.repository.TaskRepository 
-          return (T) RepositoryModule_ProvideTaskRepositoryFactory.provideTaskRepository(singletonCImpl.provideTaskDaoProvider.get());
+          return (T) RepositoryModule_ProvideTaskRepositoryFactory.provideTaskRepository(singletonCImpl.provideTaskDaoProvider.get(), singletonCImpl.provideCategoryDaoProvider.get());
 
           case 1: // com.taskwise.data.local.dao.TaskDao 
           return (T) DatabaseModule_ProvideTaskDaoFactory.provideTaskDao(singletonCImpl.provideTaskDatabaseProvider.get());
 
           case 2: // com.taskwise.data.local.database.TaskDatabase 
           return (T) DatabaseModule_ProvideTaskDatabaseFactory.provideTaskDatabase(ApplicationContextModule_ProvideContextFactory.provideContext(singletonCImpl.applicationContextModule));
+
+          case 3: // com.taskwise.data.local.dao.CategoryDao 
+          return (T) DatabaseModule_ProvideCategoryDaoFactory.provideCategoryDao(singletonCImpl.provideTaskDatabaseProvider.get());
 
           default: throw new AssertionError(id);
         }

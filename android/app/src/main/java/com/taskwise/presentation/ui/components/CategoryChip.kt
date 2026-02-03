@@ -11,31 +11,18 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.taskwise.domain.model.Category
-import com.taskwise.presentation.ui.theme.*
 
 @Composable
 fun CategoryChip(
     category: Category,
     modifier: Modifier = Modifier
 ) {
-    val backgroundColor = when (category) {
-        Category.WORKING -> CategoryWorking.copy(alpha = 0.1f)
-        Category.LEARNING -> CategoryLearning.copy(alpha = 0.1f)
-        Category.HEALTH -> CategoryHealth.copy(alpha = 0.1f)
-        Category.ENTERTAINING -> CategoryEntertaining.copy(alpha = 0.1f)
-        Category.OTHERS -> CategoryOthers.copy(alpha = 0.1f)
-    }
-
-    val textColor = when (category) {
-        Category.WORKING -> CategoryWorking
-        Category.LEARNING -> CategoryLearning
-        Category.HEALTH -> CategoryHealth
-        Category.ENTERTAINING -> CategoryEntertaining
-        Category.OTHERS -> CategoryOthers
-    }
+    val baseColor = Color(category.color)
+    val backgroundColor = baseColor.copy(alpha = 0.12f)
+    val textColor = baseColor
 
     Text(
-        text = category.displayName,
+        text = category.name,
         style = MaterialTheme.typography.labelSmall,
         color = textColor,
         modifier = modifier

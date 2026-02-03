@@ -1,7 +1,7 @@
 package com.taskwise.presentation.ui.screens.home;
 
 import com.taskwise.domain.usecase.DeleteTaskUseCase;
-import com.taskwise.domain.usecase.GetTasksUseCase;
+import com.taskwise.domain.usecase.GetTaskTreeUseCase;
 import com.taskwise.domain.usecase.ToggleTaskCompletionUseCase;
 import dagger.internal.DaggerGenerated;
 import dagger.internal.Factory;
@@ -24,34 +24,35 @@ import javax.inject.Provider;
     "KotlinInternalInJava"
 })
 public final class HomeViewModel_Factory implements Factory<HomeViewModel> {
-  private final Provider<GetTasksUseCase> getTasksUseCaseProvider;
+  private final Provider<GetTaskTreeUseCase> getTaskTreeUseCaseProvider;
 
   private final Provider<DeleteTaskUseCase> deleteTaskUseCaseProvider;
 
   private final Provider<ToggleTaskCompletionUseCase> toggleTaskCompletionUseCaseProvider;
 
-  public HomeViewModel_Factory(Provider<GetTasksUseCase> getTasksUseCaseProvider,
+  public HomeViewModel_Factory(Provider<GetTaskTreeUseCase> getTaskTreeUseCaseProvider,
       Provider<DeleteTaskUseCase> deleteTaskUseCaseProvider,
       Provider<ToggleTaskCompletionUseCase> toggleTaskCompletionUseCaseProvider) {
-    this.getTasksUseCaseProvider = getTasksUseCaseProvider;
+    this.getTaskTreeUseCaseProvider = getTaskTreeUseCaseProvider;
     this.deleteTaskUseCaseProvider = deleteTaskUseCaseProvider;
     this.toggleTaskCompletionUseCaseProvider = toggleTaskCompletionUseCaseProvider;
   }
 
   @Override
   public HomeViewModel get() {
-    return newInstance(getTasksUseCaseProvider.get(), deleteTaskUseCaseProvider.get(), toggleTaskCompletionUseCaseProvider.get());
+    return newInstance(getTaskTreeUseCaseProvider.get(), deleteTaskUseCaseProvider.get(), toggleTaskCompletionUseCaseProvider.get());
   }
 
-  public static HomeViewModel_Factory create(Provider<GetTasksUseCase> getTasksUseCaseProvider,
+  public static HomeViewModel_Factory create(
+      Provider<GetTaskTreeUseCase> getTaskTreeUseCaseProvider,
       Provider<DeleteTaskUseCase> deleteTaskUseCaseProvider,
       Provider<ToggleTaskCompletionUseCase> toggleTaskCompletionUseCaseProvider) {
-    return new HomeViewModel_Factory(getTasksUseCaseProvider, deleteTaskUseCaseProvider, toggleTaskCompletionUseCaseProvider);
+    return new HomeViewModel_Factory(getTaskTreeUseCaseProvider, deleteTaskUseCaseProvider, toggleTaskCompletionUseCaseProvider);
   }
 
-  public static HomeViewModel newInstance(GetTasksUseCase getTasksUseCase,
+  public static HomeViewModel newInstance(GetTaskTreeUseCase getTaskTreeUseCase,
       DeleteTaskUseCase deleteTaskUseCase,
       ToggleTaskCompletionUseCase toggleTaskCompletionUseCase) {
-    return new HomeViewModel(getTasksUseCase, deleteTaskUseCase, toggleTaskCompletionUseCase);
+    return new HomeViewModel(getTaskTreeUseCase, deleteTaskUseCase, toggleTaskCompletionUseCase);
   }
 }

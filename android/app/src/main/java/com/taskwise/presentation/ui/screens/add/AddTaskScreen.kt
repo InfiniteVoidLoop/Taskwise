@@ -5,6 +5,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.filled.ArrowDropDown
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -16,6 +17,9 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import com.taskwise.domain.model.Category
 import com.taskwise.presentation.ui.components.CategoryChip
 import kotlinx.coroutines.launch
+import java.time.Instant
+import java.time.ZoneId
+import java.time.format.DateTimeFormatter
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -76,6 +80,8 @@ fun AddTaskScreen(
                     onTitleChange = viewModel::updateTitle,
                     onDescriptionChange = viewModel::updateDescription,
                     onCategoryChange = viewModel::updateCategory,
+                    onParentChange = viewModel::updateParentId,
+                    onDueDateChange = viewModel::updateDueDate,
                     onSaveClick = viewModel::saveTask,
                     modifier = Modifier.fillMaxSize()
                 )
@@ -91,9 +97,38 @@ private fun AddTaskForm(
     onTitleChange: (String) -> Unit,
     onDescriptionChange: (String) -> Unit,
     onCategoryChange: (Category) -> Unit,
+    onParentChange: (Long?) -> Unit,
+    onDueDateChange: (Long?) -> Unit,
     onSaveClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    var parentMenuExpanded by remember { mutableStateOf(false) }
+    var showDatePicker by remember { mutableStateOf(false) }
+    val datePickerState = rememberDatePickerState(initialSelectedDateMillis = uiState.dueDate)
+    LaunchedEffect(uiState.dueDate) {
+        datePickerState.setSelection(uiState.dueDate)
+    }
+
+    if (showDatePicker) {
+        DatePickerDialog(
+            onDismissRequest = { showDatePicker = false },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        val selected = datePickerState.selectedDateMillis
+                        onDueDateChange(selected?.let { normalizeToLocalStartOfDay(it) })
+                        showDatePicker = false
+                    }
+                ) { Text("Set") }
+            },
+            dismissButton = {
+                TextButton(onClick = { showDatePicker = false }) { Text("Cancel") }
+            }
+        ) {
+            DatePicker(state = datePickerState)
+        }
+    }
+
     Column(
         modifier = modifier
             .verticalScroll(rememberScrollState())
@@ -137,18 +172,86 @@ private fun AddTaskForm(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            Category.values().forEach { category ->
+            uiState.categories.forEach { category ->
                 FilterChip(
                     selected = uiState.category == category,
                     onClick = { onCategoryChange(category) },
-                    label = { Text(category.displayName) },
+                    label = { Text(category.name) },
                     leadingIcon = {
                         CategoryChip(category = category)
                     },
                     modifier = Modifier.semantics {
-                        contentDescription = "Select ${category.displayName} category"
+                        contentDescription = "Select ${category.name} category"
                     }
                 )
+            }
+        }
+
+        // Parent task selection
+        Box(modifier = Modifier.fillMaxWidth()) {
+            OutlinedTextField(
+                value = formatParentLabel(uiState.parentId, uiState.parentOptions),
+                onValueChange = {},
+                label = { Text("Parent Task") },
+                placeholder = { Text("No parent") },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .semantics { contentDescription = "Parent task selector" },
+                readOnly = true,
+                trailingIcon = {
+                    IconButton(onClick = { parentMenuExpanded = true }) {
+                        Icon(
+                            imageVector = Icons.Default.ArrowDropDown,
+                            contentDescription = "Select parent task"
+                        )
+                    }
+                }
+            )
+
+            DropdownMenu(
+                expanded = parentMenuExpanded,
+                onDismissRequest = { parentMenuExpanded = false },
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                DropdownMenuItem(
+                    text = { Text("No parent") },
+                    onClick = {
+                        onParentChange(null)
+                        parentMenuExpanded = false
+                    }
+                )
+                uiState.parentOptions.forEach { option ->
+                    DropdownMenuItem(
+                        text = { Text(formatParentOption(option)) },
+                        onClick = {
+                            onParentChange(option.id)
+                            parentMenuExpanded = false
+                        }
+                    )
+                }
+            }
+        }
+
+        // Deadline
+        OutlinedTextField(
+            value = formatDueDate(uiState.dueDate),
+            onValueChange = {},
+            label = { Text("Deadline") },
+            placeholder = { Text("Select a date") },
+            modifier = Modifier
+                .fillMaxWidth()
+                .semantics { contentDescription = "Task deadline input field" },
+            readOnly = true,
+            trailingIcon = {
+                TextButton(onClick = { showDatePicker = true }) {
+                    Text("Pick")
+                }
+            }
+        )
+
+        if (uiState.dueDate != null) {
+            TextButton(onClick = { onDueDateChange(null) }) {
+                Text("Clear deadline")
             }
         }
 
@@ -173,4 +276,26 @@ private fun AddTaskForm(
             }
         }
     }
+}
+
+private fun formatDueDate(millis: Long?): String {
+    if (millis == null) return ""
+    val date = Instant.ofEpochMilli(millis).atZone(ZoneId.systemDefault()).toLocalDate()
+    return date.format(DateTimeFormatter.ofPattern("MMM d, yyyy"))
+}
+
+private fun formatParentLabel(parentId: Long?, options: List<ParentOption>): String {
+    if (parentId == null) return "No parent"
+    return options.firstOrNull { it.id == parentId }?.let { formatParentOption(it) } ?: "No parent"
+}
+
+private fun formatParentOption(option: ParentOption): String {
+    val indent = "  ".repeat(option.depth)
+    return "$indent${option.title}"
+}
+
+private fun normalizeToLocalStartOfDay(millis: Long): Long {
+    val zone = ZoneId.systemDefault()
+    val localDate = Instant.ofEpochMilli(millis).atZone(zone).toLocalDate()
+    return localDate.atStartOfDay(zone).toInstant().toEpochMilli()
 }

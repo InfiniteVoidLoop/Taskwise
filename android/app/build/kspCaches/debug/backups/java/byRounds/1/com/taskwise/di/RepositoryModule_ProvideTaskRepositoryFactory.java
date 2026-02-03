@@ -1,5 +1,6 @@
 package com.taskwise.di;
 
+import com.taskwise.data.local.dao.CategoryDao;
 import com.taskwise.data.local.dao.TaskDao;
 import com.taskwise.domain.repository.TaskRepository;
 import dagger.internal.DaggerGenerated;
@@ -26,21 +27,25 @@ import javax.inject.Provider;
 public final class RepositoryModule_ProvideTaskRepositoryFactory implements Factory<TaskRepository> {
   private final Provider<TaskDao> taskDaoProvider;
 
-  public RepositoryModule_ProvideTaskRepositoryFactory(Provider<TaskDao> taskDaoProvider) {
+  private final Provider<CategoryDao> categoryDaoProvider;
+
+  public RepositoryModule_ProvideTaskRepositoryFactory(Provider<TaskDao> taskDaoProvider,
+      Provider<CategoryDao> categoryDaoProvider) {
     this.taskDaoProvider = taskDaoProvider;
+    this.categoryDaoProvider = categoryDaoProvider;
   }
 
   @Override
   public TaskRepository get() {
-    return provideTaskRepository(taskDaoProvider.get());
+    return provideTaskRepository(taskDaoProvider.get(), categoryDaoProvider.get());
   }
 
   public static RepositoryModule_ProvideTaskRepositoryFactory create(
-      Provider<TaskDao> taskDaoProvider) {
-    return new RepositoryModule_ProvideTaskRepositoryFactory(taskDaoProvider);
+      Provider<TaskDao> taskDaoProvider, Provider<CategoryDao> categoryDaoProvider) {
+    return new RepositoryModule_ProvideTaskRepositoryFactory(taskDaoProvider, categoryDaoProvider);
   }
 
-  public static TaskRepository provideTaskRepository(TaskDao taskDao) {
-    return Preconditions.checkNotNullFromProvides(RepositoryModule.INSTANCE.provideTaskRepository(taskDao));
+  public static TaskRepository provideTaskRepository(TaskDao taskDao, CategoryDao categoryDao) {
+    return Preconditions.checkNotNullFromProvides(RepositoryModule.INSTANCE.provideTaskRepository(taskDao, categoryDao));
   }
 }

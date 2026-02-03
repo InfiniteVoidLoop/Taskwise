@@ -1,12 +1,6 @@
 R_DEF: Internal format may change without notice
 local
 color black
-color category_entertaining
-color category_health
-color category_learning
-color category_others
-color category_working
-color purple_200
 color purple_500
 color purple_700
 color teal_200
@@ -18,8 +12,12 @@ string all_categories
 string app_name
 string calendar
 string cancel
+string categories
 string category
 string complete_task
+string completed_today
+string created_today
+string daily_log
 string dark_theme
 string delete_task
 string description
@@ -29,8 +27,11 @@ string filter_by_category
 string home
 string light_theme
 string no_tasks
+string no_tasks_completed
+string no_tasks_created
 string progress
 string save
+string save_changes
 string search_tasks
 string settings
 string system_theme

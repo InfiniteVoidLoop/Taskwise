@@ -10,7 +10,11 @@ data class TaskEntity(
     val title: String,
     val description: String,
     val createdAt: Long,
-    val category: String,
+    val updatedAt: Long,
+    val categoryId: Long,
     val isCompleted: Boolean = false,
-    val dueDate: Long? = null
+    val completedAt: Long? = null,
+    val dueDate: Long? = null,
+    val parentId: Long? = null,
+    val sortOrder: Int = 0
 )

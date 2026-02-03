@@ -5,17 +5,18 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
-import com.taskwise.domain.model.Category
 import com.taskwise.domain.model.Task
-import com.taskwise.presentation.ui.theme.*
+import androidx.compose.ui.graphics.Color
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Delete
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TaskCard(
     task: Task,
     onToggleComplete: () -> Unit,
+    onDelete: () -> Unit,
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -36,13 +37,7 @@ fun TaskCard(
                 checked = task.isCompleted,
                 onCheckedChange = { onToggleComplete() },
                 colors = CheckboxDefaults.colors(
-                    checkedColor = when (task.category) {
-                        Category.WORKING -> CategoryWorking
-                        Category.LEARNING -> CategoryLearning
-                        Category.HEALTH -> CategoryHealth
-                        Category.ENTERTAINING -> CategoryEntertaining
-                        Category.OTHERS -> CategoryOthers
-                    }
+                    checkedColor = Color(task.category.color)
                 )
             )
 
@@ -73,6 +68,15 @@ fun TaskCard(
                 Spacer(modifier = Modifier.height(8.dp))
 
                 CategoryChip(category = task.category)
+            }
+
+            Spacer(modifier = Modifier.width(8.dp))
+
+            IconButton(onClick = onDelete) {
+                Icon(
+                    imageVector = Icons.Default.Delete,
+                    contentDescription = "Delete task"
+                )
             }
         }
     }

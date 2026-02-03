@@ -5,6 +5,10 @@ import com.taskwise.di.DatabaseModule;
 import com.taskwise.di.RepositoryModule;
 import com.taskwise.presentation.ui.MainActivity_GeneratedInjector;
 import com.taskwise.presentation.ui.screens.add.AddTaskViewModel_HiltModules;
+import com.taskwise.presentation.ui.screens.categories.ManageCategoriesViewModel_HiltModules;
+import com.taskwise.presentation.ui.screens.daily.DailyLogViewModel_HiltModules;
+import com.taskwise.presentation.ui.screens.date.TasksByDateViewModel_HiltModules;
+import com.taskwise.presentation.ui.screens.edit.EditTaskViewModel_HiltModules;
 import com.taskwise.presentation.ui.screens.home.HomeViewModel_HiltModules;
 import dagger.Binds;
 import dagger.Component;
@@ -160,9 +164,13 @@ public final class TaskwiseApplication_HiltComponents {
   @Subcomponent(
       modules = {
           AddTaskViewModel_HiltModules.KeyModule.class,
+          DailyLogViewModel_HiltModules.KeyModule.class,
+          EditTaskViewModel_HiltModules.KeyModule.class,
           HiltWrapper_ActivityRetainedComponentManager_LifecycleModule.class,
           HiltWrapper_SavedStateHandleModule.class,
           HomeViewModel_HiltModules.KeyModule.class,
+          ManageCategoriesViewModel_HiltModules.KeyModule.class,
+          TasksByDateViewModel_HiltModules.KeyModule.class,
           ActivityCBuilderModule.class,
           ViewModelCBuilderModule.class
       }
@@ -201,8 +209,12 @@ public final class TaskwiseApplication_HiltComponents {
   @Subcomponent(
       modules = {
           AddTaskViewModel_HiltModules.BindsModule.class,
+          DailyLogViewModel_HiltModules.BindsModule.class,
+          EditTaskViewModel_HiltModules.BindsModule.class,
           HiltWrapper_HiltViewModelFactory_ViewModelModule.class,
-          HomeViewModel_HiltModules.BindsModule.class
+          HomeViewModel_HiltModules.BindsModule.class,
+          ManageCategoriesViewModel_HiltModules.BindsModule.class,
+          TasksByDateViewModel_HiltModules.BindsModule.class
       }
   )
   @ViewModelScoped
